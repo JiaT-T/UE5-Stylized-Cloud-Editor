@@ -1,0 +1,17 @@
+20261230-152758-f89fc3ac
+x 202 y 567 frames 300..359 G 41 130 max step 89 dark frames [324, 326, 328, 330, 332, 334, 336, 338, 340, 342, 344, 346, 348, 350, 352, 354, 356, 358]
+x 1717 y 567 frames 300..359 G 46 128 max step 82 dark frames [324, 326, 328, 330, 332, 334, 336, 338, 340, 342, 344, 346, 348, 350, 352, 354, 356, 358]
+A0 ground disappeared or exposure changed
+exit 1
+ControlNoOcclusion
+x 202 y 567 frames 300..359 G 127 130 max step 1 dark frames []
+x 1717 y 567 frames 300..359 G 128 128 max step 0 dark frames []
+Ground continuity PASS
+
+exit 0
+ControlHZB
+x 202 y 567 frames 300..359 G 127 130 max step 1 dark frames []
+x 1717 y 567 frames 300..359 G 128 128 max step 0 dark frames []
+Ground continuity PASS
+
+exit 0

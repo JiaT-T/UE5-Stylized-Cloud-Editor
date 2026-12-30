@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "None",
+    "sha256_original": "676809361833179ae6371b22e723ed3a38a346e4a71526c40e43afb833d691c3",
+    "rows": 2252,
+    "device_samples": 22,
+    "device_first": "2026/12/30 15:38:27.830",
+    "device_last": "2026/12/30 15:38:33.381"
+  },
+  {
+    "mode": "Native",
+    "sha256_original": "8181651d41f3756d12d485976546400d997fb8611d07506bd26a0afb2aeef464",
+    "rows": 2252,
+    "device_samples": 50,
+    "device_first": "2026/12/30 15:38:49.894",
+    "device_last": "2026/12/30 15:39:02.850"
+  },
+  {
+    "mode": "Arc",
+    "sha256_original": "bfba8b8b065f63c33615ca73d79289df232636e43efad60826c96accf30a9064",
+    "rows": 2252,
+    "device_samples": 29,
+    "device_first": "2026/12/30 15:39:19.585",
+    "device_last": "2026/12/30 15:39:26.989"
+  }
+]

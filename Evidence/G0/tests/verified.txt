@@ -1,0 +1,22 @@
+Editor1 log entries containing errors/failed ensures: 0 warnings: 2 normal exit: True
+Editor2 log entries containing errors/failed ensures: 0 warnings: 2 normal exit: True
+StillsArc log entries containing errors/failed ensures: 0 warnings: 25 normal exit: True
+Movie screenshot events 360 0000 0359
+MovieArc log entries containing errors/failed ensures: 0 warnings: 25 normal exit: True
+PerfNone log entries containing errors/failed ensures: 0 warnings: 25 normal exit: True
+PerfNative log entries containing errors/failed ensures: 0 warnings: 25 normal exit: True
+PerfArc log entries containing errors/failed ensures: 0 warnings: 25 normal exit: True
+Identical logged render CVars across 5 game processes: 34
+Stills 23 original PNGs match, size (1920, 1080)
+Editor1 5 original PNGs match, size (1314, 403)
+Editor2 5 original PNGs match, size (1314, 403)
+All archived movie frames and MP4 match originals.
+None.csv 2252 all captured header and measurement rows match
+Native.csv 2252 all captured header and measurement rows match
+Arc.csv 2252 all captured header and measurement rows match
+Recomputed summary SHA256 ce3a20be5c0e4588c63d016f8415b75f501700416cdeb027283b5f54d905217b
+Video h264 (1920, 1080) 30.0 fps (360, 12.0)
+Original sequence 359 adjacent frame pairs, diagnostic only. Mean absolute change on 192x108 8-bit luma.
+Largest change and frame number: [(3.701, 178), (3.641, 177), (3.562, 179), (3.558, 176), (3.523, 175), (3.436, 180)]
+Tail (300-359) largest change 0.724
+Movie and evidence integrity PASS

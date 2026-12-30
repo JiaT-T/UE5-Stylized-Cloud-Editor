@@ -1,0 +1,4 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" CloudToolsEditor Win64 Development -Project=<repo>\CloudTools.uproject -WaitMutex -NoHotReloadFromIDE -NoUBA -clean
+Cleaning CloudToolsEditor binaries...
+Trace written to file <home>\AppData\Local\UnrealBuildTool\Trace.uba with size 2.8kb

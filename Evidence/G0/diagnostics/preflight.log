@@ -1,0 +1,43 @@
+--- pre-map.log
+[2026.12.30-07.14.12:473][  0]LogSavePackage: Warning: 被保存的资产/Game/Examples/A0.A0没有任何提供的Object标记（0x10000003）；保存包会导致数据丢失。带-dpcvars=save.FixupStandaloneFlags=1运行以添加RF_Standalone标记。
+[2026.12.30-07.14.12:474][  0]LogInit: Display: LogSavePackage: Warning: 被保存的资产/Game/Examples/A0.A0没有任何提供的Object标记（0x10000003）；保存包会导致数据丢失。带-dpcvars=save.FixupStandaloneFlags=1运行以添加RF_Standalone标记。
+--- pre-stale.log
+[2026.12.30-07.14.50:177][  0]LogSavePackage: Warning: 不能保存资产“Plugins/StylizedCloud/Content/G0/T_Circle.uasset”，因为它只加载了一部分
+[2026.12.30-07.14.50:179][  0]LogSavePackage: Warning: 不能保存资产“Content/Examples/M_Ground.uasset”，因为它只加载了一部分
+[2026.12.30-07.14.50:180][  0]LogSavePackage: Warning: 不能保存资产“Content/Examples/M_Marker.uasset”，因为它只加载了一部分
+[2026.12.30-07.14.50:180][  0]LogInit: Display: LogSavePackage: Warning: 不能保存资产“Plugins/StylizedCloud/Content/G0/T_Circle.uasset”，因为它只加载了一部分
+[2026.12.30-07.14.50:180][  0]LogInit: Display: LogSavePackage: Warning: 不能保存资产“Content/Examples/M_Ground.uasset”，因为它只加载了一部分
+[2026.12.30-07.14.50:180][  0]LogInit: Display: LogSavePackage: Warning: 不能保存资产“Content/Examples/M_Marker.uasset”，因为它只加载了一部分
+--- noUsage.log
+[2026.12.30-07.16.47:214][700]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+[2026.12.30-07.16.47:307][708]LogOutputDevice: Error: Ensure condition failed: Resource->bProduced || Resource->bExternal || Resource->bQueuedForUpload  [File:<Epic>/Engine\Source\Runtime\RenderCore\Private\RenderGraphValidation.cpp] [Line: 654]
+[2026.12.30-07.16.47:307][708]LogOutputDevice: Error: Pass ApplyLowerHemisphereColor has a read dependency on SkyLight.LowResCloudTexture, but it was never written to.
+[2026.12.30-07.16.49:061][800]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+[2026.12.30-07.16.49:493][900]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+[2026.12.30-07.16.49:916][  0]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+--- warm.log
+[2026.12.30-07.11.08:161][  0]LogEnhancedInput: Error: [RemoveTagsFromInputMode] Null player input, unable to remove tags '(GameplayTags=((TagName="InputMode.Game"),(TagName="InputMode.Menu")))' from the input mode
+[2026.12.30-07.11.08:161][  0]LogEnhancedInput: Error: [AppendTagsToInputMode] Null player input, unable to append tags '(GameplayTags=((TagName="InputMode.Game"),(TagName="InputMode.Menu")))' to the input mode
+--- editorLog.log
+[2026.12.30-07.21.55:809][  0]LogTemp: Error test: UE::UnifiedErrorTest::Empty: [空错误]
+[2026.12.30-07.21.55:877][  0]LogAutomationTest: FUnifiedErrorTest_CreateErrorMessage: 失败 (0.13ms)
+[2026.12.30-07.21.55:877][  0]LogAutomationTest: FUnifiedErrorTest_CreateErrorMessageWithContext: 失败 (0.06ms)
+[2026.12.30-07.21.55:877][  0]LogAutomationTest: FStructuredLogFormatTest: 失败 (0.40ms)
+[2026.12.30-07.22.03:208][349]LogTemp: Display: [T01] EditorCheck PASS
+--- editorEnglish.log
+[2026.12.30-07.22.29:645][  0]LogTemp: Error test: UE::UnifiedErrorTest::Empty: [Empty error]
+[2026.12.30-07.22.29:711][  0]LogAutomationTest: FUnifiedErrorTest_CreateErrorMessage: Success (0.12ms)
+[2026.12.30-07.22.29:711][  0]LogAutomationTest: FUnifiedErrorTest_CreateErrorMessageWithContext: Success (0.04ms)
+[2026.12.30-07.22.29:711][  0]LogAutomationTest: FStructuredLogFormatTest: Success (0.34ms)
+[2026.12.30-07.22.37:312][349]LogTemp: Display: [T01] EditorCheck PASS
+--- FlightDirect.log
+[2026.12.30-07.26.26:972][  0]LogHttpListener: Error: HttpListener unable to bind to 127.0.0.1:8000
+[2026.12.30-07.26.26:972][  0]LogModelContextProtocol: Error: MCP server listener could not start on port 8000. See the preceding HTTPServer error for the reason. Set a different port in Editor Preferences -> Plugins -> Model Context Protocol, or pass -ModelContextProtocolPort=N.
+--- ControlNoOcclusion.log
+[2026.12.30-07.33.24:729][  0]r.AllowOcclusionQueries = "false"
+[2026.12.30-07.33.24:729][  0]r.AllowOcclusionQueries = "false"      LastSetBy: Console
+[2026.12.30-07.34.24:702][486]LogTemp: Display: [A0] complete task=Movie mode=Arc
+--- ControlHZB.log
+[2026.12.30-07.34.51:526][  0]LogTemp: Display: [A0] r.AllowOcclusionQueries=true
+[2026.12.30-07.34.51:526][  0]LogTemp: Display: [A0] r.HZBOcclusion=1
+[2026.12.30-07.35.52:103][486]LogTemp: Display: [A0] complete task=Movie mode=Arc

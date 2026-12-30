@@ -1,0 +1,3 @@
+x 202 y 567 frames 300..359 G 127 130 max step 1 dark frames []
+x 1717 y 567 frames 300..359 G 128 128 max step 0 dark frames []
+Ground continuity PASS
