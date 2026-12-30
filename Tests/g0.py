@@ -99,6 +99,7 @@ def capture(ue, dest, task, mode="Arc"):
                    ["[A0] viewport=1920x1080", "[A0] r.ScreenPercentage=100",
                     "[A0] sg.EffectsQuality=1", "[A0] r.DynamicRes.OperationMode=0",
                     "[A0] r.VolumetricRenderTarget.Mode=1", "[A0] tracingMaxKm=14.00",
+                    "[A0] r.HZBOcclusion=1", "[A0] r.AllowOcclusionQueries=true",
                     f"[A0] complete task={task} mode={mode}"])
 
 
@@ -153,6 +154,7 @@ def movie(ue, dest):
     capture(ue, dest, "Movie")
     for frame in range(360):
         png(dest / "Movie" / f"{frame:04}.png")
+    run([sys.executable, ROOT / "Tests/check_motion.py", dest / "Movie"], dest / "motion.txt")
     video = dest / "A0_Arc.mp4"
     run([ffmpeg, "-framerate", "30", "-start_number", "0", "-i", dest / "Movie/%04d.png",
          "-frames:v", "360", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "16",

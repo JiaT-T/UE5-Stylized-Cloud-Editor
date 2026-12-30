@@ -52,7 +52,7 @@ void LogSettings()
         TEXT("r.VolumetricRenderTarget.ReprojectionBoxConstraint"),
         TEXT("r.VolumetricRenderTarget.MinimumDistanceKmToEnableReprojection"),
         TEXT("r.VolumetricRenderTarget.UpsamplingMode"),
-        TEXT("r.GPUCsvStatsEnabled") })
+        TEXT("r.AllowOcclusionQueries"), TEXT("r.HZBOcclusion"), TEXT("r.GPUCsvStatsEnabled") })
     {
         auto* Var = IConsoleManager::Get().FindConsoleVariable(Name);
         UE_LOG(LogTemp, Display, TEXT("[A0] %s=%s"), Name, Var ? *Var->GetString() : TEXT("missing"));
