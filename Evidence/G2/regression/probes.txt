@@ -1,0 +1,19 @@
+Cumulus_1_A Thin_1_A RGB MAE 10.019
+Cumulus_1_A Low_1_A RGB MAE 4.8439
+CircleG1_3_A Cumulus_3_A RGB MAE 14.3761
+Cumulus_5_C Coarse_5_C RGB MAE 9.1486
+Cumulus_5_C Smooth_5_C RGB MAE 6.4543
+Cumulus_5_C Seed_5_C RGB MAE 9.5323
+Cumulus_5_C Repeat_5_C RGB MAE 0.0022
+None_1_A Zero_1_A RGB MAE 0.1945
+Outside_1_A ZeroVisible_1_A RGB MAE 0.1952
+None_1_A ZeroVisible_1_A RGB MAE 0.959
+None_3_A Zero_3_A RGB MAE 0.1251
+Outside_3_A ZeroVisible_3_A RGB MAE 0.1311
+None_3_A ZeroVisible_3_A RGB MAE 1.1075
+Cumulus_5_A Cumulus_5_C RGB MAE 26.906
+Cumulus_5_A Cumulus_5_D RGB MAE 82.1242
+Cumulus centre and 8 km shifts [186.3, 122, 126, 121.7, 122]
+MatchedArc centre and 8 km shifts [186.3, 122.3, 123, 120.3, 123.7]
+arc centre 114.3
+G1 stills probes PASS

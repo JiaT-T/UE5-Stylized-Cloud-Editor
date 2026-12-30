@@ -1,0 +1,18 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.30-09.47.06:866][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-09.47.06:866][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.30-09.47.07:453][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.30-09.47.07:453][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.30-09.47.07:454][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.30-09.47.08:009][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.30-09.47.19:240][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-09.47.19:563][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.30-09.47.22:005][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.30-09.47.22:373][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.075ms to complete.
+[2026.12.30-09.47.23:655][  0]LogTemp: Display: [G1Editor] Default material=MID_M_Cumulus_0 mask=T_Crown height=2.56 density=1.00 visible=1
+[2026.12.30-09.47.25:256][ 80]LogTemp: Display: [G1Editor] Thin material=MID_M_Cumulus_0 mask=T_Crown height=1.20 density=1.00 visible=1
+[2026.12.30-09.47.25:985][160]LogTemp: Display: [G1Editor] NoCloud material=MID_M_Cumulus_0 mask=T_Crown height=1.20 density=0.00 visible=0
+[2026.12.30-09.47.26:703][240]LogTemp: Display: [G1Editor] Restored material=MID_M_Cumulus_0 mask=T_Crown height=2.56 density=1.00 visible=1
+[2026.12.30-09.47.27:422][319]LogTemp: Display: [T01] EditorCheck PASS
+[2026.12.30-09.47.30:577][320]LogExit: Exiting.

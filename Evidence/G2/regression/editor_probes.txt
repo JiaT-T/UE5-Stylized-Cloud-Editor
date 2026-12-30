@@ -1,0 +1,4 @@
+Default Thin RGB MAE 12.6456
+Thin NoCloud RGB MAE 4.8697
+Default Restored RGB MAE 0.0
+G1 editor probes PASS

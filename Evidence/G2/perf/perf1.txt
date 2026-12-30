@@ -1,0 +1,27 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.30-09.45.42:718][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-09.45.42:718][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.30-09.45.43:301][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.30-09.45.43:301][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.30-09.45.43:302][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.30-09.45.43:839][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.30-09.45.53:673][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-09.45.53:973][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.30-09.45.56:239][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.30-09.45.56:563][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.064ms to complete.
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] idle realtime=0 override=Background Process
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] r.VolumetricRenderTarget.Mode=1
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] r.VolumetricRenderTarget.UpsamplingMode=4
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] r.VolumetricCloud.ViewRaySampleMaxCount=128
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] r.VolumetricCloud.Shadow.ViewRaySampleMaxCount=16
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] r.VolumetricCloud.SampleMinCount=12
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] r.ScreenPercentage=100
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] sg.EffectsQuality=3
+[2026.12.30-09.45.59:259][125]LogTemp: Display: [G2] viewport 1640x995 mask=1024
+[2026.12.30-09.45.59:878][185]LogTemp: Display: [G2] tick=140 samples=17 drawn=16 completed=16 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.46.01:370][325]LogTemp: Display: [G2] tick=280 samples=50 drawn=49 completed=49 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.46.02:972][465]LogTemp: Display: [G2] tick=420 samples=83 drawn=83 completed=82 queued=1 pending=0 poll=0
+[2026.12.30-09.46.04:129][566]LogTemp: Display: [G2] inputs=366 previews=103 GPU completed=103
+[2026.12.30-09.46.04:129][566]LogTemp: Display: [G2] CHECK PASS frame=521
+[2026.12.30-09.46.07:405][567]LogExit: Exiting.

@@ -1,0 +1,40 @@
+Development snapshots before 0178f8d5. Excerpts only. Do not use for acceptance timings.
+
+--- 01 first launch ---
+[2026.12.30-09.29.06:083][  0]LogWindows: Error: Unhandled Exception: EXCEPTION_ACCESS_VIOLATION reading address 0x0000026ce5010000
+[2026.12.30-09.29.06:083][  0]LogWindows: Error: [Callstack] 0x00007ffe0e326473 UnrealEditor-D3D12RHI.dll!UnknownFunction []
+[2026.12.30-09.29.06:083][  0]LogWindows: Error: [Callstack] 0x00007ffe0e31abd9 UnrealEditor-D3D12RHI.dll!UnknownFunction []
+
+--- 02 first Slate automation event ---
+Array index out of bounds: 0 into an array of size 0
+[2026.12.30-09.31.57:822][125]LogWindows: Error: Array index out of bounds: 0 into an array of size 0
+[2026.12.30-09.31.57:822][125]LogWindows: Error: [Callstack] 0x000001fce4245fa7 UnrealEditor-StylizedCloudEditor.dll!`anonymous namespace'::FCloudCheck::Send() [Plugins\StylizedCloud\Source\StylizedCloudEditor\Private\CloudCheck.cpp:75]
+
+--- 03 fractional projection ---
+[2026.12.30-09.33.56:357][114]LogTemp: Error: [G2] FAIL frame=69 world to screen to metres
+[2026.12.30-09.33.56:363][114]LogTemp: Display: [G2] 4000m 2 vs 81 points: maxDelta=0 holes=0 ray=-310.950,1093.782
+
+--- 04 projection after fix ---
+[2026.12.30-09.34.50:734][114]LogTemp: Display: [G2] 4000m 2 vs 81 points: maxDelta=0 holes=0 ray=-320.000,1100.000
+[2026.12.30-09.34.52:130][245]LogTemp: Display: [G2] CHECK PASS frame=200
+
+--- 05 preview submitted but no viewport render ---
+[2026.12.30-09.38.07:768][185]LogTemp: Display: [G2] tick=140 samples=16 drawn=0 completed=0 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.38.09:281][325]LogTemp: Display: [G2] tick=280 samples=49 drawn=17 completed=17 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.38.10:828][465]LogTemp: Display: [G2] tick=420 samples=82 drawn=17 completed=17 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.38.12:254][605]LogTemp: Display: [G2] tick=560 samples=102 drawn=17 completed=17 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.38.13:421][745]LogTemp: Display: [G2] tick=700 samples=102 drawn=17 completed=17 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.38.13:846][796]LogTemp: Error: [G2] FAIL frame=751 GPU timeout
+
+--- 06 refresh on revision ---
+[2026.12.30-09.39.57:069][125]LogTemp: Display: [G2] idle realtime=0 override=Background Process
+[2026.12.30-09.39.57:773][185]LogTemp: Display: [G2] tick=140 samples=18 drawn=18 completed=18 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.39.59:473][325]LogTemp: Display: [G2] tick=280 samples=52 drawn=52 completed=52 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.40.01:162][465]LogTemp: Display: [G2] tick=420 samples=85 drawn=84 completed=84 queued=-1 pending=-1 poll=-1
+[2026.12.30-09.40.02:459][566]LogTemp: Display: [G2] inputs=366 previews=106 GPU completed=106
+[2026.12.30-09.40.02:459][566]LogTemp: Display: [G2] CHECK PASS frame=521
+
+--- 07 unity compile with constant ray ---
+Plugins\StylizedCloud\Source\StylizedCloudEditor\Private\CloudViewport.cpp(79) : error C4723
+   inlined at Plugins\StylizedCloud\Source\StylizedCloudEditor\Private\CloudCheck.cpp(145) <call to FCloudViewClient::Intersect>
+Result: Failed (OtherCompilationError)

@@ -1,0 +1,50 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.30-09.46.10:693][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-09.46.10:693][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.30-09.46.11:293][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.30-09.46.11:293][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.30-09.46.11:294][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.30-09.46.11:866][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.30-09.46.22:590][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-09.46.22:906][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.30-09.46.25:102][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.30-09.46.25:407][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.069ms to complete.
+[2026.12.30-09.46.28:129][115]LogTemp: Display: [G2] frame=10 Blank groups=0 source=a988dff7 mask=a738ea1c
+[2026.12.30-09.46.30:378][188]LogTemp: Display: [G2] press Radius frame=143
+[2026.12.30-09.46.30:775][203]LogTemp: Display: [G2] press Strength frame=158
+[2026.12.30-09.46.31:147][217]LogTemp: Display: [G2] press Hardness frame=172
+[2026.12.30-09.46.33:061][277]LogTemp: Display: [G2] frame=172 First groups=1 source=66272ddd mask=0f644487
+[2026.12.30-09.46.33:256][284]LogTemp: Display: [G2] press New frame=239
+[2026.12.30-09.46.33:649][299]LogTemp: Display: [G2] press Radius frame=254
+[2026.12.30-09.46.34:006][312]LogTemp: Display: [G2] press Strength frame=267
+[2026.12.30-09.46.36:745][391]LogTemp: Display: [G2] frame=286 Pair groups=2 source=8e60fa4c mask=32c585ab
+[2026.12.30-09.46.36:939][398]LogTemp: Display: [G2] press Beauty frame=353
+[2026.12.30-09.46.38:017][435]LogTemp: Display: [G2] frame=330 Profile groups=2 source=8e60fa4c mask=32c585ab
+[2026.12.30-09.46.38:349][447]LogTemp: Display: [G2] press Top frame=402
+[2026.12.30-09.46.38:776][462]LogTemp: Display: [G2] press Erase frame=417
+[2026.12.30-09.46.39:173][476]LogTemp: Display: [G2] press Radius frame=431
+[2026.12.30-09.46.41:619][547]LogTemp: Display: [G2] frame=442 Erase groups=2 source=bf99fe41 mask=581886d4
+[2026.12.30-09.46.41:760][552]LogTemp: Display: [G2] press Group1 frame=507
+[2026.12.30-09.46.42:101][565]LogTemp: Display: [G2] press Group2 frame=520
+[2026.12.30-09.46.42:479][580]LogTemp: Display: [G2] press Move frame=535
+[2026.12.30-09.46.44:908][648]LogTemp: Display: [G2] frame=543 Move groups=2 source=6c03a95a mask=78f03f97
+[2026.12.30-09.46.45:082][654]LogTemp: Display: [G2] press Scale frame=609
+[2026.12.30-09.46.47:401][721]LogTemp: Display: [G2] frame=616 Scale groups=2 source=debcdc8e mask=b04ed497
+[2026.12.30-09.46.47:595][728]LogTemp: Display: [G2] press Undo frame=683
+[2026.12.30-09.46.47:763][734]LogEditorTransaction: Undo 缩放云团
+[2026.12.30-09.46.48:406][755]LogTemp: Display: [G2] frame=650 Undo groups=2 source=6c03a95a mask=78f03f97
+[2026.12.30-09.46.48:562][761]LogTemp: Display: [G2] press Redo frame=716
+[2026.12.30-09.46.48:720][767]LogEditorTransaction: Redo 缩放云团
+[2026.12.30-09.46.49:327][787]LogTemp: Display: [G2] frame=682 Redo groups=2 source=debcdc8e mask=b04ed497
+[2026.12.30-09.46.49:436][791]LogTemp: Display: [G2] press Toggle frame=746
+[2026.12.30-09.46.50:121][815]LogTemp: Display: [G2] press Toggle frame=770
+[2026.12.30-09.46.50:923][843]LogTemp: Display: [G2] press Delete frame=798
+[2026.12.30-09.46.51:837][875]LogTemp: Display: [G2] frame=770 Delete groups=1 source=5ca90910 mask=0f644487
+[2026.12.30-09.46.52:032][882]LogTemp: Display: [G2] press Undo frame=837
+[2026.12.30-09.46.52:199][888]LogEditorTransaction: Undo 删除云团
+[2026.12.30-09.46.52:675][902]LogTemp: Display: [G2] press Beauty frame=857
+[2026.12.30-09.46.54:153][953]LogTemp: Display: [G2] frame=848 Restored groups=2 source=debcdc8e mask=b04ed497
+[2026.12.30-09.46.54:590][968]LogTemp: Display: [G2] BGRA 1920x1080 frames=864
+[2026.12.30-09.46.54:591][968]LogTemp: Display: [G2] CHECK PASS frame=923
+[2026.12.30-09.46.57:530][969]LogExit: Exiting.

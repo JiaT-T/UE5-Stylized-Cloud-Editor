@@ -1,0 +1,17 @@
+{
+  "sha": "0178f8d5cdcd426f00972d1d5d0c9141baa736fe",
+  "run": "20261230-174506-0178f8d5-check",
+  "action": "check",
+  "map": "/Game/Examples/G2",
+  "source_changes": "",
+  "ue": {
+    "MajorVersion": 5,
+    "MinorVersion": 9,
+    "PatchVersion": 0,
+    "Changelist": 61469031,
+    "CompatibleChangelist": 0,
+    "IsLicenseeVersion": 0,
+    "IsPromotedBuild": 1,
+    "BranchName": "++UE5+Release-5.9"
+  }
+}

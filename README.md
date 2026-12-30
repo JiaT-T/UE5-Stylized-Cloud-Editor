@@ -1,5 +1,15 @@
 # UE5 风格化体积云编辑器
 
+## G2 · 试画一朵云
+
+本机双击 [打开积云画布.cmd](打开积云画布.cmd)。也可直接在 UE 5.9 打开 **Content → Examples → G2**，点 **工具 → 积云画布 Cloud Painter**。新检出先按下方说明拉取 LFS 资产并构建编辑器。
+
+在网格内左键拖画，点 **橡皮** 擦掉一半，再按 **Ctrl+Z**。画第二朵前点 **＋ 新云团**。负责人请实际试用这三步，G2-06 等待确认。
+
+[操作说明](docs/G2积云画布.md) · [连续实录](Evidence/G2/video/G2_Painter.mp4) · [测试、原图与响应时间](Evidence/G2/report.md) · [逐项记录](docs/验收记录.md)
+
+## G1 · 视觉基准
+
 **G1 单朵可控积云**已于 2026-12-30 通过负责人视觉验收。先在本地双击[视觉验收页](Evidence/G1/index.html)，切换同机位前后对比、光照与参数，播放[12 秒原生视口录像](Evidence/G1/video/G1_Cumulus.mp4)。也可直接打开[原图与 GPU 报告](Evidence/G1/report.md)。
 
 ## 查看 G1
@@ -42,4 +52,4 @@ python Tests/g0.py view --mode Arc --view 2 --sun B
 
 ## 开发交接
 
-先读 [AGENTS.md](AGENTS.md)、[开发路线与验收](docs/开发路线与验收.md) 和 [当前进度](docs/当前进度.md)，再用 `git rev-parse --show-toplevel`、`git status -sb` 和 `git log -3 --oneline` 核对仓库。G1 已验收，G2 未授权。
+先读 [AGENTS.md](AGENTS.md)、[开发路线与验收](docs/开发路线与验收.md) 和 [当前进度](docs/当前进度.md)，再用 `git rev-parse --show-toplevel`、`git status -sb` 和 `git log -3 --oneline` 核对仓库。G1 已验收，G2 等待负责人上机确认，G3 未启动。

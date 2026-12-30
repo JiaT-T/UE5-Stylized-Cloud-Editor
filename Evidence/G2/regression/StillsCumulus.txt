@@ -1,0 +1,134 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.30-09.47.33:969][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-09.47.34:542][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.30-09.47.34:551][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.30-09.47.34:551][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.30-09.47.34:552][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.30-09.47.35:108][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.30-09.47.44:683][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-09.47.44:902][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.30-09.47.45:828][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ActorLayersWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:828][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:828][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertHeaderWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:828][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'UObjectLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:828][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'FolderCompatibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DiskSizeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ItemAttributeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ItemAttributeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataItemTypeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataVirtualPathWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetNameWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'StaticMeshTrianglesWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedHeaderConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'SocketWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'TypeInfoWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:829][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'VisibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-09.47.45:904][  0]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] sg.EffectsQuality=1
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.ScreenPercentage=100
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.DynamicRes.OperationMode=0
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud=1
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud.SampleMinCount=12
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud.DistanceToSampleMaxCount=4
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud.ViewRaySampleMaxCount=128
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud.Shadow.ViewRaySampleMaxCount=16
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud.ReflectionRaySampleMaxCount=32
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud.Shadow.ReflectionRaySampleMaxCount=8
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricCloud.ShadowMap.RaySampleMaxCount=64
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget=1
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.Mode=1
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.PreferAsyncCompute=0
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.ReprojectionBoxConstraint=0
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.MinimumDistanceKmToEnableReprojection=0
+[2026.12.30-09.47.45:907][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.UpsamplingMode=4
+[2026.12.30-09.47.46:443][  3]LogTemp: Display: [A0] viewport=1920x1080
+[2026.12.30-09.47.47:026][ 96]LogTemp: Display: [A0] shot=Cumulus_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.47.47:535][100]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.48:168][196]LogTemp: Display: [A0] shot=Cumulus_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.47.48:338][200]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.49:053][296]LogTemp: Display: [A0] shot=Cumulus_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.47.49:224][300]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.49:779][396]LogTemp: Display: [A0] shot=Cumulus_5_C.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.47.50:132][400]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.50:937][496]LogTemp: Display: [A0] shot=Cumulus_6_C.png eye=X=-353000.000 Y=-188000.000 Z=12000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.47.51:154][500]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.51:815][596]LogTemp: Display: [A0] shot=Cumulus_5_D.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-17.000000 Y=-174.000000 R=-0.000000
+[2026.12.30-09.47.52:043][600]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.52:668][696]LogTemp: Display: [A0] shot=Cumulus_1_B.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-19.000000 Y=157.000000 R=-0.000000
+[2026.12.30-09.47.52:865][700]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.53:341][796]LogTemp: Display: [A0] shot=Cumulus_5_A.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.47.53:754][800]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.54:276][896]LogTemp: Display: [A0] shot=Cumulus_4_A.png eye=X=0.000 Y=0.000 Z=2700000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.47.54:422][900]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.55:050][996]LogTemp: Display: [A0] shot=Cumulus_2_B.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-19.000000 Y=157.000000 R=-0.000000
+[2026.12.30-09.47.55:232][  0]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.55:840][ 96]LogTemp: Display: [A0] shot=Cumulus_1_C.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.47.56:038][100]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.56:671][196]LogTemp: Display: [A0] shot=Cumulus_2_C.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.47.56:841][200]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.57:449][296]LogTemp: Display: [A0] shot=Cumulus_1_D.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-17.000000 Y=-174.000000 R=-0.000000
+[2026.12.30-09.47.57:649][300]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.58:470][396]LogTemp: Display: [A0] shot=Cumulus_6_D.png eye=X=-353000.000 Y=-188000.000 Z=12000.000 sun=P=-17.000000 Y=-174.000000 R=-0.000000
+[2026.12.30-09.47.58:667][400]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.47.59:472][496]LogTemp: Display: [A0] shot=Cumulus_6_A.png eye=X=-353000.000 Y=-188000.000 Z=12000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.00:224][596]LogTemp: Display: [A0] shot=Arc_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.00:824][696]LogTemp: Display: [A0] shot=Arc_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.01:395][796]LogTemp: Display: [A0] shot=Arc_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.01:566][800]LogTemp: Display: [G1] MatchedArc mask=T_Arc height=1.20 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.02:147][896]LogTemp: Display: [A0] shot=MatchedArc_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.02:356][900]LogTemp: Display: [G1] MatchedArc mask=T_Arc height=1.20 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.02:903][996]LogTemp: Display: [A0] shot=MatchedArc_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.03:084][  0]LogTemp: Display: [G1] MatchedArc mask=T_Arc height=1.20 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.03:613][ 96]LogTemp: Display: [A0] shot=MatchedArc_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.03:791][100]LogTemp: Display: [G1] MatchedArc mask=T_Arc height=1.20 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.04:228][196]LogTemp: Display: [A0] shot=MatchedArc_4_A.png eye=X=0.000 Y=0.000 Z=2700000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.04:381][200]LogTemp: Display: [G1] Legacy mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_G0Volume_0
+[2026.12.30-09.48.04:920][296]LogTemp: Display: [A0] shot=Legacy_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.05:134][300]LogTemp: Display: [G1] Legacy mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_G0Volume_1
+[2026.12.30-09.48.05:626][396]LogTemp: Display: [A0] shot=Legacy_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.05:827][400]LogTemp: Display: [G1] Legacy mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_G0Volume_2
+[2026.12.30-09.48.06:304][496]LogTemp: Display: [A0] shot=Legacy_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.06:484][500]LogTemp: Display: [G1] Legacy mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_G0Volume_3
+[2026.12.30-09.48.06:858][596]LogTemp: Display: [A0] shot=Legacy_5_C.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.48.07:138][600]LogTemp: Display: [G1] Legacy mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_G0Volume_4
+[2026.12.30-09.48.07:636][696]LogTemp: Display: [A0] shot=Legacy_6_C.png eye=X=-353000.000 Y=-188000.000 Z=12000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.48.07:846][700]LogTemp: Display: [G1] Legacy mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_G0Volume_5
+[2026.12.30-09.48.08:228][796]LogTemp: Display: [A0] shot=Legacy_5_D.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-17.000000 Y=-174.000000 R=-0.000000
+[2026.12.30-09.48.08:483][800]LogTemp: Display: [G1] Thin mask=T_Crown height=1.20 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.09:064][896]LogTemp: Display: [A0] shot=Thin_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.09:254][900]LogTemp: Display: [G1] Coarse mask=T_Crown height=2.56 density=1.00 scale=1.80 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.09:703][996]LogTemp: Display: [A0] shot=Coarse_5_C.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.48.10:042][  0]LogTemp: Display: [G1] Smooth mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=0.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.10:512][ 96]LogTemp: Display: [A0] shot=Smooth_5_C.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.48.10:914][100]LogTemp: Display: [G1] Low mask=T_Crown height=2.56 density=0.18 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.11:674][196]LogTemp: Display: [A0] shot=Low_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.11:859][200]LogTemp: Display: [G1] Seed mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=713 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.12:345][296]LogTemp: Display: [A0] shot=Seed_5_C.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.48.12:760][300]LogTemp: Display: [G1] Repeat mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.13:241][396]LogTemp: Display: [A0] shot=Repeat_5_C.png eye=X=-673000.000 Y=0.000 Z=106000.000 sun=P=-34.000000 Y=88.000000 R=-0.000000
+[2026.12.30-09.48.13:646][400]LogTemp: Display: [G1] CircleG1 mask=T_Circle height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.14:231][496]LogTemp: Display: [A0] shot=CircleG1_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.14:750][596]LogTemp: Display: [A0] shot=None_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.14:883][600]LogTemp: Display: [G1] Zero mask=T_Crown height=2.56 density=0.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=0 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.15:237][696]LogTemp: Display: [A0] shot=Zero_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.15:375][700]LogTemp: Display: [G1] ZeroVisible mask=T_Crown height=2.56 density=0.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.15:846][796]LogTemp: Display: [A0] shot=ZeroVisible_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.15:999][800]LogTemp: Display: [G1] Outside mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=1000.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.16:484][896]LogTemp: Display: [A0] shot=Outside_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.16:640][900]LogTemp: Display: [G1] Outside mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=1000.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.17:109][996]LogTemp: Display: [A0] shot=Outside_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.17:618][ 96]LogTemp: Display: [A0] shot=None_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.17:799][100]LogTemp: Display: [G1] Zero mask=T_Crown height=2.56 density=0.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=0 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.18:133][196]LogTemp: Display: [A0] shot=Zero_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.18:292][200]LogTemp: Display: [G1] ZeroVisible mask=T_Crown height=2.56 density=0.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-09.48.18:756][296]LogTemp: Display: [A0] shot=ZeroVisible_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-09.48.19:989][301]LogExit: Exiting.

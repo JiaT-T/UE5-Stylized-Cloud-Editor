@@ -1,0 +1,14 @@
+{
+  "updates": 103,
+  "cpu_raster_bind_ms": {
+    "median": 16.1556,
+    "p95": 21.0035,
+    "maximum": 25.9303
+  },
+  "input_gpu_observed_ms": {
+    "median": 61.5565,
+    "p95": 74.1697,
+    "maximum": 87.2784
+  },
+  "p95_pass": true
+}

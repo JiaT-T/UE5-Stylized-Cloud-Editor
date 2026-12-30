@@ -1,4 +1,22 @@
-# G0 复测入口
+# CloudTools 复测入口
+
+## G2 画布
+
+交互方式见[操作说明](../docs/G2积云画布.md)。自动测试从空白 [G2 地图](../Content/Examples/G2.umap)开始。请先关闭本项目的编辑器。使用与 G0 相同的 UE 查找逻辑，另需 Python 的 imageio-ffmpeg。录制需在项目所在盘预留约 8 GB。以下命令在仓库根目录分开执行。
+
+```powershell
+python Tests/g2.py all
+python Tests/g1.py editor
+python Tests/g1.py stills
+python Tests/g1.py movie
+python Tests/g2.py perf
+```
+
+- `all` 增量编译 CloudToolsEditor，顺序启动独立的 `check`、`perf` 和 `movie`。后面三条 G1 命令复用验收时的测试，最后再独立测一次画布。单独调用子命令时使用已编译代码。
+- `check` 验证射线、重采样、遮罩确定性、云团隔离与 UE 事务、输入取消、视角和切图。`perf` 不抓图，输出原始时间与按更新计算的统计。`movie` 从第一帧连续录制完整窗口，保留原始 BGRA、原图及 H.264。`ui` 只重演操作并保存关键帧。`open` 在可见编辑器中启动工具供人工操作。
+- [g2.py](g2.py) 每次建立 `Saved/G2/时间-提交-动作/`，产物在 UI 子目录。要求真实 DX12/SM6，检查错误、地图和正常退出。复测前核对 run.json 的 sha 及 source_changes。历史版本与结果见 [G2 报告](../Evidence/G2/report.md)。从干净检出复测应先拉取 Git LFS。
+
+## G0 复测入口
 
 用例按[规范第 5 节](../docs/开发路线与验收.md)编号。脚本从自身位置找项目。要求 Win64、Git、UE 5.9、Visual Studio C++、Windows SDK、Python 3.10+。图像探针依赖 Pillow，录屏封装需要 PATH 上的 FFmpeg（libx264）或 Python 的 imageio-ffmpeg。本机两个包均已安装。NVIDIA 机器使用 nvidia-smi 记录整卡功耗与显存。主数据来自 UE CSV Profiler。
 
