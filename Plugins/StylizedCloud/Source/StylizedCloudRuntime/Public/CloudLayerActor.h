@@ -79,7 +79,10 @@ public:
     virtual void OnConstruction(const FTransform& Transform) override;
     virtual void PostRegisterAllComponents() override;
     virtual void BeginPlay() override;
-    bool Apply();
+    virtual bool Apply();
+
+protected:
+    bool Bind(UTexture2D* Footprint, bool bHasCoverage);
 
 private:
     UPROPERTY(Transient, DuplicateTransient)

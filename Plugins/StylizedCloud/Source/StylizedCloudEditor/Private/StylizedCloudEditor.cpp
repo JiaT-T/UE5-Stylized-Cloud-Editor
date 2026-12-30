@@ -1,4 +1,5 @@
 #include "Editor.h"
+#include "CloudStudio.h"
 #include "EngineUtils.h"
 #include "Components/VolumetricCloudComponent.h"
 #include "G0Probe.h"
@@ -33,6 +34,7 @@ class FStylizedCloudEditorModule : public IModuleInterface
 public:
     void StartupModule() override
     {
+        if (!IsRunningCommandlet() && GIsEditor) CloudStudio::Install();
         PreviewCommand = IConsoleManager::Get().RegisterConsoleCommand(
             TEXT("Cloud.G0"), TEXT("Preview the tagged A0 layer: Arc|Circle|Square|Native|None"),
             FConsoleCommandWithArgsDelegate::CreateStatic(&Preview));
@@ -41,6 +43,7 @@ public:
 
     void ShutdownModule() override
     {
+        if (!IsRunningCommandlet() && GIsEditor) CloudStudio::Remove();
         IConsoleManager::Get().UnregisterConsoleObject(PreviewCommand);
     }
 };

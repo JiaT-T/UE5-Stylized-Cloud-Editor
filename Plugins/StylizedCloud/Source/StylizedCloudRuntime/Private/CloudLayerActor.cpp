@@ -31,11 +31,16 @@ void ACloudLayerActor::BeginPlay()
 
 bool ACloudLayerActor::Apply()
 {
+    return Bind(Shape.Mask, true);
+}
+
+bool ACloudLayerActor::Bind(UTexture2D* Footprint, bool bHasCoverage)
+{
     if (!IsValid(Target) || Target->GetWorld() != GetWorld()) return false;
     auto* Layer = Target->FindComponentByClass<UVolumetricCloudComponent>();
     if (!Layer) return false;
 
-    if (!Shape.Mask || !VolumeMaterial || VolumeMaterial->GetMaterial()->MaterialDomain != MD_Volume
+    if (!Footprint || !VolumeMaterial || VolumeMaterial->GetMaterial()->MaterialDomain != MD_Volume
         || !VolumeMaterial->GetMaterial()->GetUsageByFlag(MATUSAGE_VolumetricCloud))
     {
         Layer->SetVisibility(false);
@@ -51,7 +56,7 @@ bool ACloudLayerActor::Apply()
     const float U = Sequence.FRand(), V = Sequence.FRand(), W = Sequence.FRand();
     const FVector Km = GetActorLocation() * 1.e-5;
     const float Width = FMath::Clamp(Shape.WidthKm, 1.f, 12.f);
-    Preview->SetTextureParameterValue(TEXT("Footprint"), Shape.Mask);
+    Preview->SetTextureParameterValue(TEXT("Footprint"), Footprint);
     Preview->SetVectorParameterValue(TEXT("Area"), FLinearColor(Km.X, Km.Y, Width, 0));
     Preview->SetVectorParameterValue(TEXT("NoiseOffset"), FLinearColor(U, V, W));
     Preview->SetScalarParameterValue(TEXT("Density"), FMath::Clamp(Style.Density, 0.f, 3.f));
@@ -62,6 +67,6 @@ bool ACloudLayerActor::Apply()
     Layer->SetLayerBottomAltitude(FMath::Clamp(BaseKm, .5f, 5.f));
     Layer->SetLayerHeight(FMath::Clamp(ThicknessKm, .4f, 4.f));
     Layer->SetMaterial(Preview);
-    Layer->SetVisibility(Style.Density > 0.f);
+    Layer->SetVisibility(bHasCoverage && Style.Density > 0.f);
     return Layer->GetMaterial() == Preview;
 }
