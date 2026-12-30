@@ -55,7 +55,9 @@ def main():
         flags = []
         if args.action != "open":
             sun = args.sun or ("A" if args.action == "tour" else "C")
-            flags = ["-game", *g0.WINDOW, "-A0Mode=" + args.mode, f"-A0View={args.view}",
+            # Tour moves the camera but keeps its initial FOV. Start from the A0 lens.
+            view = 1 if args.action == "tour" else args.view
+            flags = ["-game", *g0.WINDOW, "-A0Mode=" + args.mode, f"-A0View={view}",
                      "-A0Task=" + args.action.title(), "-G1Sun=" + sun]
         sp.Popen([ue / "Binaries/Win64/UnrealEditor.exe", g0.PROJECT, MAP, *g0.COMMON, *flags],
                  cwd=g0.ROOT)
