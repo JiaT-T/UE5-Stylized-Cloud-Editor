@@ -73,7 +73,9 @@ void FCloudViewClient::Zoom(float Wheel)
     Position();
 }
 
-bool FCloudViewClient::Intersect(FVector O,FVector D,double Z,FVector& Hit)
+// The parallel-ray regression supplies a literal zero. Keep the checked
+// division out of the caller's constant folding in MSVC unity builds.
+FORCENOINLINE bool FCloudViewClient::Intersect(FVector O,FVector D,double Z,FVector& Hit)
 {
     if (FMath::Abs(D.Z)<.003) return false;
     const double T=(Z-O.Z)/D.Z;
