@@ -16,6 +16,7 @@ docs/开发路线与验收.md -text !eol
 *.gz binary
 *.csv -text
 *.cpp text eol=lf
+*.ush text eol=lf
 *.h text eol=lf
 *.cs text eol=lf
 *.ps1 text eol=lf

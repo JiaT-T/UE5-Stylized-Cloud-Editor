@@ -1,4 +1,7 @@
 #include "A0Path.h"
+#include "G1Views.h"
+#include "CloudLayerActor.h"
+#include "Engine/Texture2D.h"
 #include "G0Probe.h"
 #include "AssetCompilingManager.h"
 #include "Components/VolumetricCloudComponent.h"
@@ -38,7 +41,7 @@ bool ProbeMask(const TCHAR* Shape, bool bCentre, bool bCorner, bool bMinusX)
     return bOk;
 }
 
-bool SaveView(FViewport* Viewport, const TCHAR* Mode)
+bool SaveView(FViewport* Viewport, const TCHAR* Mode, const TCHAR* Gate = TEXT("G0"))
 {
     TArray<FColor> Pixels;
     if (!GetViewportScreenShot(Viewport, Pixels)) return false;
@@ -46,7 +49,7 @@ bool SaveView(FViewport* Viewport, const TCHAR* Mode)
     for (auto& Pixel : Pixels) Pixel.A = 255;
     TArray64<uint8> Png;
     FImageUtils::PNGCompressImageArray(Size.X, Size.Y, Pixels, Png);
-    const FString Directory = A0::OutputRoot() / TEXT("Editor");
+    const FString Directory = A0::OutputRoot(Gate) / TEXT("Editor");
     IFileManager::Get().MakeDirectory(*Directory, true);
     const FString File = Directory / (FString(Mode) + TEXT(".png"));
     UE_LOG(LogTemp, Display, TEXT("[T01] viewport=%dx%d %s"), Size.X, Size.Y, *File);
@@ -68,12 +71,70 @@ class FCloudToolsEditorModule : public IModuleInterface
         return false;
     }
 
+    // Exercise normal reflected property change notification. Never call Apply from the test.
+    bool TickG1(UWorld* World, FLevelEditorViewportClient* View)
+    {
+        TActorIterator<ACloudLayerActor> It(World);
+        if (!It || !It->Target) return End(false);
+        ACloudLayerActor* Actor = *It;
+        auto* Layer = Actor->Target->FindComponentByClass<UVolumetricCloudComponent>();
+        if (!Layer) return End(false);
+        constexpr int32 Dwell = 80;
+        constexpr const TCHAR* Names[] = {TEXT("Default"), TEXT("Thin"), TEXT("NoCloud"), TEXT("Restored")};
+        const int32 Step = Frame / Dwell;
+        if (Frame == 0)
+        {
+            View->SetRealtime(true);
+            View->SetGameView(true);
+            View->SetViewLocation(G1Views::Eye(5).GetLocation());
+            View->SetViewRotation(G1Views::Eye(5).Rotator());
+            const FIntPoint Size = View->Viewport->GetSizeXY();
+            View->ViewFOV = FMath::RadiansToDegrees(2.f * FMath::Atan(
+                FMath::Tan(FMath::DegreesToRadians(G1Views::Fov(5) * .5f)) * Size.X/Size.Y * 9.f/16.f));
+        }
+        if (Frame % Dwell == 0)
+        {
+            if (Step > 0)
+            {
+                const FName Member = Step == 1 ? GET_MEMBER_NAME_CHECKED(ACloudLayerActor, ThicknessKm)
+                                               : GET_MEMBER_NAME_CHECKED(ACloudLayerActor, Style);
+                auto* Prop = Actor->GetClass()->FindPropertyByName(Member);
+                if (!Prop) return End(false);
+                Actor->PreEditChange(Prop);
+                if (Step == 1) Actor->ThicknessKm = 1.2f;
+                if (Step == 2) Actor->Style.Density = 0.f;
+                if (Step == 3)
+                {
+                    Actor->ThicknessKm = 2.56f;
+                    Actor->Style.Density = 1.f;
+                }
+                FPropertyChangedEvent Event(Prop, EPropertyChangeType::ValueSet);
+                Actor->PostEditChangeProperty(Event);
+            }
+            FAssetCompilingManager::Get().FinishAllCompilation();
+            float Density = -1.f;
+            UTexture* Mask = nullptr;
+            auto* MI = Layer->GetMaterial();
+            if (!MI || !MI->GetScalarParameterValue(FMaterialParameterInfo(TEXT("Density")), Density)
+                || !MI->GetTextureParameterValue(FMaterialParameterInfo(TEXT("Footprint")), Mask)) return End(false);
+            UE_LOG(LogTemp,Display,TEXT("[G1Editor] %s material=%s mask=%s height=%.2f density=%.2f visible=%d"),
+                Names[Step],*GetNameSafe(MI),*GetNameSafe(Mask),Layer->LayerHeight,Density,Layer->IsVisible());
+            if (Mask != Actor->Shape.Mask || !FMath::IsNearlyEqual(Actor->ThicknessKm,Layer->LayerHeight)
+                || Actor->Style.Density != Density || Layer->IsVisible() != (Step != 2)) return End(false);
+        }
+        View->Invalidate();
+        if (Frame % Dwell == Dwell - 1 && !SaveView(View->Viewport, Names[Step], TEXT("G1"))) return End(false);
+        if (++Frame == UE_ARRAY_COUNT(Names) * Dwell) return End(true);
+        return true;
+    }
+
     bool Tick(float)
     {
         if (++Wait > 1800) return End(false);
         if (!GEditor) return true;
         UWorld* World = GEditor->GetEditorWorldContext().World();
-        if (!World || World->GetOutermost()->GetName() != TEXT("/Game/Examples/A0")) return true;
+        const bool bG1 = FParse::Param(FCommandLine::Get(), TEXT("G1EditorCheck"));
+        if (!World || World->GetOutermost()->GetName() != (bG1 ? TEXT("/Game/Examples/G1") : TEXT("/Game/Examples/A0"))) return true;
         FLevelEditorViewportClient* View = nullptr;
         for (auto* Candidate : GEditor->GetLevelViewportClients())
         {
@@ -84,6 +145,7 @@ class FCloudToolsEditorModule : public IModuleInterface
             }
         }
         if (!View) return true;
+        if (bG1) return TickG1(World, View);
         if (Frame == 0)
         {
             if (!ProbeMask(TEXT("Circle"), true, false, true)
@@ -129,7 +191,8 @@ class FCloudToolsEditorModule : public IModuleInterface
 public:
     void StartupModule() override
     {
-        if (GIsEditor && !IsRunningCommandlet() && FParse::Param(FCommandLine::Get(), TEXT("A0EditorCheck")))
+        if (GIsEditor && !IsRunningCommandlet() && (FParse::Param(FCommandLine::Get(), TEXT("A0EditorCheck"))
+            || FParse::Param(FCommandLine::Get(), TEXT("G1EditorCheck"))))
         {
             Handle = FTSTicker::GetCoreTicker().AddTicker(FTickerDelegate::CreateRaw(this, &FCloudToolsEditorModule::Tick));
         }

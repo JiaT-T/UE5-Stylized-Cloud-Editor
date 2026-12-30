@@ -56,10 +56,10 @@ def read_frames(folder: Path, mode: str):
     return frames
 
 
-def reduce_captures(folder: Path):
-    data = {mode: read_frames(folder, mode) for mode in MODES}
+def reduce_captures(folder: Path, modes=MODES):
+    data = {mode: read_frames(folder, mode) for mode in modes}
     rows = []
-    for mode in MODES:
+    for mode in modes:
         runs = []
         for run in range(3):
             first = LEAD + (2 * run + 1) * SAMPLES

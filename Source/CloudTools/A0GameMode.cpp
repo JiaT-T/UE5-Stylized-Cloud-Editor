@@ -83,18 +83,17 @@ void AA0GameMode::BeginPlay()
         Cloud = It->FindComponentByClass<UVolumetricCloudComponent>();
     }
     APlayerController* PC = World->GetFirstPlayerController();
-    if (!Sun || !Cloud || !PC || !G0Probe::Apply(*Cloud, Mode))
+    if (!Sun || !Cloud || !PC || !ApplyMode())
     {
         Finish(false);
         return;
     }
     Camera = World->SpawnActor<ACameraActor>();
-    Camera->SetActorTransform(A0::View(Index));
     Camera->GetCameraComponent()->SetFieldOfView(A0::Fov);
     Camera->GetCameraComponent()->SetAspectRatio(16.f / 9.f);
     PC->bAutoManageActiveCameraTarget = false;
     PC->SetViewTarget(Camera);
-    Sun->SetActorRotation(FParse::Param(FCommandLine::Get(), TEXT("A0SunB")) ? A0::SunB : A0::SunA);
+    SetView(Index);
     if (!IsRunningGame())
     {
         SetActorTickEnabled(false);
@@ -111,7 +110,7 @@ void AA0GameMode::BeginPlay()
         SetActorTickEnabled(Task == TEXT("Tour"));
         return;
     }
-    Output = A0::OutputRoot() / Task;
+    Output = OutputRoot() / Task;
     IFileManager::Get().MakeDirectory(*Output, true);
     if (Task == TEXT("Stills")) SetShot();
     else if (Task != TEXT("Movie") && Task != TEXT("Perf"))
@@ -127,6 +126,27 @@ void AA0GameMode::BeginPlay()
         Cloud->LayerBottomAltitude, Cloud->LayerHeight, Cloud->ViewSampleCountScale, Cloud->ShadowViewSampleCountScale);
 }
 
+bool AA0GameMode::ApplyMode()
+{
+    return G0Probe::Apply(*Cloud, Mode);
+}
+
+FString AA0GameMode::OutputRoot() const
+{
+    return A0::OutputRoot();
+}
+
+void AA0GameMode::SetView(int32 Index)
+{
+    Camera->SetActorTransform(A0::View(Index));
+    Sun->SetActorRotation(FParse::Param(FCommandLine::Get(), TEXT("A0SunB")) ? A0::SunB : A0::SunA);
+}
+
+int32 AA0GameMode::ShotCount() const
+{
+    return UE_ARRAY_COUNT(Shots);
+}
+
 void AA0GameMode::SetShot()
 {
     const FShot& Shot = Shots[ShotIndex];
@@ -135,6 +155,7 @@ void AA0GameMode::SetShot()
         Finish(false);
         return;
     }
+    ShotFile = FString::Printf(TEXT("%s_%d_%s.png"), Shot.Shape, Shot.View, Shot.bSunB ? TEXT("B") : TEXT("A"));
     Camera->SetActorTransform(A0::View(Shot.View));
     Sun->SetActorRotation(Shot.bSunB ? A0::SunB : A0::SunA);
 }
@@ -186,15 +207,14 @@ void AA0GameMode::Tick(float DeltaSeconds)
     {
         if (Frame == 95)
         {
-            const FShot& Shot = Shots[ShotIndex];
-            const FString File = FString::Printf(TEXT("%s_%d_%s.png"), Shot.Shape, Shot.View, Shot.bSunB ? TEXT("B") : TEXT("A"));
+            const FString File = ShotFile;
             UE_LOG(LogTemp, Display, TEXT("[A0] shot=%s eye=%s sun=%s"), *File,
                 *Camera->GetActorLocation().ToString(), *Sun->GetActorRotation().ToString());
             FScreenshotRequest::RequestScreenshot(Output / File, false, false);
         }
         if (++Frame == 100)
         {
-            if (++ShotIndex == UE_ARRAY_COUNT(Shots)) Finish(true);
+            if (++ShotIndex == ShotCount()) Finish(true);
             else SetShot();
             Frame = 0;
         }

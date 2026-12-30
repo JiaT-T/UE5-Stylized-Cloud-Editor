@@ -69,9 +69,9 @@ def build(ue, dest, clean):
     run(args, dest / "build.txt")
 
 
-def execute(ue, dest, name, flags, expected):
+def execute(ue, dest, name, flags, expected, map_name=MAP):
     logfile = dest / f"{name}.log"
-    command = [ue / "Binaries/Win64/UnrealEditor-Cmd.exe", PROJECT, MAP,
+    command = [ue / "Binaries/Win64/UnrealEditor-Cmd.exe", PROJECT, map_name,
                *COMMON, *BATCH, *flags, f"-A0Run={dest.name}", f"-abslog={logfile}",
                "-stdout", "-FullStdOutLogOutput"]
     elapsed = run(command, dest / (name + ".out"))
@@ -93,14 +93,14 @@ def png(path):
         raise RuntimeError(f"invalid capture size {path}")
 
 
-def capture(ue, dest, task, mode="Arc"):
+def capture(ue, dest, task, mode="Arc", map_name=MAP):
     flags = ["-game", *WINDOW, *FIXED, "-A0Task=" + task, "-A0Mode=" + mode]
     return execute(ue, dest, task + mode, flags,
                    ["[A0] viewport=1920x1080", "[A0] r.ScreenPercentage=100",
                     "[A0] sg.EffectsQuality=1", "[A0] r.DynamicRes.OperationMode=0",
                     "[A0] r.VolumetricRenderTarget.Mode=1", "[A0] tracingMaxKm=14.00",
                     "[A0] r.HZBOcclusion=1", "[A0] r.AllowOcclusionQueries=true",
-                    f"[A0] complete task={task} mode={mode}"])
+                    f"[A0] complete task={task} mode={mode}"], map_name)
 
 
 def editor(ue, dest):
@@ -125,11 +125,11 @@ def stills(ue, dest):
     run([sys.executable, ROOT / "Tests/check_views.py", dest / "Stills"], dest / "probes.txt")
 
 
-def perf(ue, dest):
+def perf(ue, dest, modes=MODES, map_name=MAP):
     folder = dest / "Perf"
     folder.mkdir(exist_ok=True)
     smi = shutil.which("nvidia-smi")
-    for mode in MODES:
+    for mode in modes:
         monitor = None
         with (folder / (mode + "_device.csv")).open("wb") as stream:
             if smi:
@@ -138,24 +138,24 @@ def perf(ue, dest):
                                     "--format=csv,nounits", "-lms", "250"],
                                    stdout=stream, creationflags=sp.CREATE_NO_WINDOW)
             try:
-                capture(ue, dest, "Perf", mode)
+                capture(ue, dest, "Perf", mode, map_name)
             finally:
                 if monitor is not None:
                     monitor.terminate()
                     monitor.wait()
-    reduce_captures(folder)
+    reduce_captures(folder, modes)
 
 
-def movie(ue, dest):
+def movie(ue, dest, mode="Arc", map_name=MAP):
     ffmpeg = shutil.which("ffmpeg")
     if not ffmpeg:
         import imageio_ffmpeg
         ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
-    capture(ue, dest, "Movie")
+    capture(ue, dest, "Movie", mode, map_name)
     for frame in range(360):
         png(dest / "Movie" / f"{frame:04}.png")
     run([sys.executable, ROOT / "Tests/check_motion.py", dest / "Movie"], dest / "motion.txt")
-    video = dest / "A0_Arc.mp4"
+    video = dest / f"{map_name.split('/')[-1]}_{mode}.mp4"
     run([ffmpeg, "-framerate", "30", "-start_number", "0", "-i", dest / "Movie/%04d.png",
          "-frames:v", "360", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "16",
          "-pix_fmt", "yuv420p", "-movflags", "+faststart", video], dest / "encode.txt")

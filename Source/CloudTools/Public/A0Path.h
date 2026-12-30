@@ -9,15 +9,15 @@ namespace A0
     inline const FRotator SunA(-38, 34, 0);
     inline const FRotator SunB(-19, 157, 0);
 
-    inline FString OutputRoot()
+    inline FString OutputRoot(const TCHAR* Gate = TEXT("G0"))
     {
         FString Run;
         FParse::Value(FCommandLine::Get(), TEXT("A0Run="), Run);
         for (TCHAR C : Run)
         {
-            if (!FChar::IsAlnum(C) && C != '_' && C != '-') return FPaths::ProjectSavedDir() / TEXT("G0");
+            if (!FChar::IsAlnum(C) && C != '_' && C != '-') return FPaths::ProjectSavedDir() / Gate;
         }
-        return FPaths::ConvertRelativePathToFull(FPaths::ProjectSavedDir() / TEXT("G0") / Run);
+        return FPaths::ConvertRelativePathToFull(FPaths::ProjectSavedDir() / Gate / Run);
     }
 
     // UE centimetres. View 4 deliberately sees more than one mask period.

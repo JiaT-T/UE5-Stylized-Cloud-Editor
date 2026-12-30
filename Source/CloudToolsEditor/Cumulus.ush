@@ -1,0 +1,35 @@
+// G1 volume extinction. All distances in km until the last line.
+float3 km = PosCm * 1.e-5;
+float2 uv = (km.xy - Bounds.xy) / Bounds.z + 0.5;
+if (any(uv < 0.0) || any(uv >= 1.0) || Optical <= 0.0) return 0.0;
+float coverage = Texture2DSampleLevel(Mask, MaskSampler, uv, 0).r;
+if (coverage <= 0.0) return 0.0;
+
+// Low frequencies move the smaller eddies, avoiding concentric rings and tiled grids.
+float3 q = km / Scale;
+float4 a = Texture3DSampleLevel(Cells, CellsSampler, q / 5.9 + OffsetUVW, 0);
+float3 drift = a.gba - 0.5;
+float4 b = Texture3DSampleLevel(Cells, CellsSampler, (q.yzx + drift.zxy*0.58) / 2.68 + OffsetUVW.zxy, 0);
+float3 roll = b.gba - 0.5;
+float3 folded = q + drift * 0.51 + roll * 0.19;
+float4 c = Texture3DSampleLevel(Cells, CellsSampler, folded.zxy / 0.91 + OffsetUVW.yzx, 0);
+float fine = Texture3DSampleLevel(Cells, CellsSampler, (folded + (c.gba-0.5)*0.085) / 0.37, 0).r;
+
+// Use a warped growth envelope inside an unwarped, finite footprint.
+float2 shiftKm = drift.xy * 0.49 + roll.xy * 0.17 + (c.gb-0.5) * 0.039 * Erode;
+float cap = Texture2DSampleLevel(Mask, MaskSampler, saturate(uv + shiftKm / Bounds.z), 0).r;
+float lift = (smoothstep(0.17, 0.78, a.r) - 0.55)*0.17 + drift.z*0.115;
+float bottom = 0.07 + 0.052*(1.0-coverage) - 0.105*drift.z;
+// A soft shelf rolls under the crown instead of extruding a vertical wall.
+float shelf = 1.0 - smoothstep(0.0, 0.19, abs(Height01 - 0.39 - 0.15 * roll.z));
+float shoulder = (0.28 + 0.72 * shelf) * (a.r-0.48) * 0.16;
+float roof = cap * (1.035 + 0.12*drift.z) + lift + shoulder;
+float air = min(roof - Height01, (Height01 - bottom)*1.70);
+
+// Convex large protrusions and finer erosion, with extra breakup near the rim.
+float ridges = (smoothstep(0.18,0.68,b.r)-0.53)*0.164 + (c.r-0.50)*0.108 + (fine-0.55)*0.040;
+float field = air + ridges * Erode;
+float core = smoothstep(-0.027, 0.17, field);
+float gate = smoothstep(0.10, 0.30, coverage);
+float ends = smoothstep(0.0, 0.075, Height01) * smoothstep(0.0, 0.10, 1.0-Height01);
+return 0.021 * Optical * core * gate * ends * (0.62 + 0.65 * a.r);

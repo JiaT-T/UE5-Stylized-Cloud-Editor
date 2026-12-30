@@ -1,5 +1,6 @@
 #include "BuildA0Commandlet.h"
 #include "A0Assets.h"
+#include "A0Fixture.h"
 #include "A0GameMode.h"
 #include "A0Path.h"
 #include "G0Probe.h"
@@ -129,6 +130,15 @@ int32 UBuildA0Commandlet::Main(const FString& Params)
     UWorld* World = UWorld::CreateWorld(EWorldType::Editor, false, TEXT("A0"), Package);
     World->SetFlags(RF_Public | RF_Standalone);
     World->EditorViews[LVT_Perspective] = FLevelViewportInfo(A0::View(1).GetLocation(), A0::View(1).Rotator(), DEFAULT_ORTHOZOOM);
+    A0Fixture::Populate(World, Arc, Ground, Marker, Cube);
+    const bool bSaved = A0Assets::Save(World);
+    World->DestroyWorld(false);
+    return bSaved ? 0 : 3;
+}
+
+void A0Fixture::Populate(UWorld* World, UMaterialInterface* Arc, UMaterialInterface* Ground,
+    UMaterialInterface* Marker, UStaticMesh* Cube)
+{
     World->GetWorldSettings()->DefaultGameMode = AA0GameMode::StaticClass();
     Sky(World, Arc);
     Cameras(World);
@@ -151,7 +161,4 @@ int32 UBuildA0Commandlet::Main(const FString& Params)
                 FVector(110, 110, 250), Marker);
         }
     }
-    const bool bSaved = A0Assets::Save(World);
-    World->DestroyWorld(false);
-    return bSaved ? 0 : 3;
 }

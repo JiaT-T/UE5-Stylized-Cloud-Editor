@@ -16,7 +16,7 @@ public:
     virtual void BeginPlay() override;
     virtual void Tick(float DeltaSeconds) override;
 
-private:
+protected:
     UPROPERTY()
     TObjectPtr<ACameraActor> Camera;
     UPROPERTY()
@@ -28,6 +28,12 @@ private:
     FString Output;
     int32 Frame = 0;
     int32 ShotIndex = 0;
-    void SetShot();
+    FString ShotFile;
+    // Only case selection varies. Keep the actual trajectory and the timing loop shared.
+    virtual void SetShot();
+    virtual int32 ShotCount() const;
+    virtual void SetView(int32 Index);
+    virtual bool ApplyMode();
+    virtual FString OutputRoot() const;
     void Finish(bool bSuccess);
 };
