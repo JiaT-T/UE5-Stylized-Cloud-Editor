@@ -1,0 +1,13 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "0.0.1",
+    "FriendlyName": "Stylized Cloud",
+    "Description": "G0 native volumetric cloud probe",
+    "Category": "Rendering",
+    "CanContainContent": true,
+    "Modules": [
+        { "Name": "StylizedCloudRuntime", "Type": "Runtime", "LoadingPhase": "Default" },
+        { "Name": "StylizedCloudEditor", "Type": "Editor", "LoadingPhase": "PostEngineInit" }
+    ]
+}

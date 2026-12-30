@@ -1,0 +1,15 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Rendering",
+    "Description": "Stylized Cloud Editor - A0 test host",
+    "Modules": [
+        { "Name": "CloudTools", "Type": "Runtime", "LoadingPhase": "Default" },
+        { "Name": "CloudToolsEditor", "Type": "Editor", "LoadingPhase": "Default" }
+    ],
+    "Plugins": [
+        { "Name": "StylizedCloud", "Enabled": true },
+        { "Name": "Fab", "Enabled": false },
+        { "Name": "AndroidFileServer", "Enabled": false }
+    ]
+}
