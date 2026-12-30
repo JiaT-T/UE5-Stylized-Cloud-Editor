@@ -188,6 +188,7 @@ UMaterial* MakeCumulus(UTexture2D* Mask, UVolumeTexture* Field, const FString& C
     };
     Link(TEXT("PosCm"),Position);
     Link(TEXT("Height01"),Height,2);
+    Link(TEXT("ShadowCm"),Height,3);
     Link(TEXT("Mask"),Shape);
     Link(TEXT("Cells"),Noise);
     Link(TEXT("Bounds"),Vector(TEXT("Area"),-360,FLinearColor(0,0,8),TEXT("Shape")));
@@ -217,7 +218,7 @@ UMaterial* MakeCumulus(UTexture2D* Mask, UVolumeTexture* Field, const FString& C
     Light->bRayMarchVolumeShadow = true;
     Light->bGroundContribution = true;
     Light->MultiScatteringApproximationOctaveCount = 2;
-    Light->ConstMultiScatteringOcclusion = .415f;
+    Light->ConstMultiScatteringOcclusion = .565f;
     Light->ConstMultiScatteringEccentricity = .45f;
     Light->MultiScatteringContribution.Connect(0,Scalar(TEXT("Scattering"),740,.685f));
     M->PostEditChange();

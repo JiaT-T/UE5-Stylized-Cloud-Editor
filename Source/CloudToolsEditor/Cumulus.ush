@@ -11,9 +11,19 @@ float4 a = Texture3DSampleLevel(Cells, CellsSampler, q / 5.9 + OffsetUVW, 0);
 float3 drift = a.gba - 0.5;
 float4 b = Texture3DSampleLevel(Cells, CellsSampler, (q.yzx + drift.zxy*0.58) / 2.68 + OffsetUVW.zxy, 0);
 float3 roll = b.gba - 0.5;
-float3 folded = q + drift * 0.51 + roll * 0.19;
-float4 c = Texture3DSampleLevel(Cells, CellsSampler, folded.zxy / 0.91 + OffsetUVW.yzx, 0);
-float fine = Texture3DSampleLevel(Cells, CellsSampler, (folded + (c.gba-0.5)*0.085) / 0.37, 0).r;
+// Distant shadow samples cover much wider steps. Keep the large forms
+// and filter out sub-step erosion before integrating their extinction.
+float distant = smoothstep(8500.0, 62000.0, ShadowCm);
+float4 c = 0.5;
+float fine = 0.55;
+[branch] if (distant < 1.0)
+{
+    float3 folded = q + drift * 0.51 + roll * 0.19;
+    c = Texture3DSampleLevel(Cells, CellsSampler, folded.zxy / 0.91 + OffsetUVW.yzx, 0);
+    fine = Texture3DSampleLevel(Cells, CellsSampler, (folded + (c.gba-0.5)*0.085) / 0.37, 0).r;
+    c = lerp(c, 0.5, distant);
+    fine = lerp(fine, 0.55, distant);
+}
 
 // Use a warped growth envelope inside an unwarped, finite footprint.
 float2 shiftKm = drift.xy * 0.49 + roll.xy * 0.17 + (c.gb-0.5) * 0.039 * Erode;
@@ -29,7 +39,9 @@ float air = min(roof - Height01, (Height01 - bottom)*1.70);
 // Convex large protrusions and finer erosion, with extra breakup near the rim.
 float ridges = (smoothstep(0.18,0.68,b.r)-0.53)*0.164 + (c.r-0.50)*0.108 + (fine-0.55)*0.040;
 float field = air + ridges * Erode;
-float core = smoothstep(-0.027, 0.17, field);
+float core = smoothstep(-0.027 - 0.06*distant, 0.17 + 0.06*distant, field);
 float gate = smoothstep(0.10, 0.30, coverage);
 float ends = smoothstep(0.0, 0.075, Height01) * smoothstep(0.0, 0.10, 1.0-Height01);
-return 0.021 * Optical * core * gate * ends * (0.62 + 0.65 * a.r);
+// Art-directed transmission on long light paths only. The view ray stays unchanged.
+float strength = lerp(1.0, 0.16, distant);
+return 0.021 * Optical * strength * core * gate * ends * (0.62 + 0.65 * a.r);
