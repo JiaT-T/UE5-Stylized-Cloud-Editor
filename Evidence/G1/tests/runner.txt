@@ -1,0 +1,79 @@
+2026-12-30T16:43:50 Run <repo>\Saved\G1\20261230-164350-a8b8170a
+2026-12-30T16:43:50 <UE>\Engine\Build\BatchFiles\Build.bat CloudToolsEditor Win64 Development -Project=<repo>\CloudTools.uproject -WaitMutex -NoHotReloadFromIDE -NoUBA -clean
+2026-12-30T16:43:52 exit=0 elapsed=1.484s
+2026-12-30T16:43:52 <UE>\Engine\Build\BatchFiles\Build.bat CloudToolsEditor Win64 Development -Project=<repo>\CloudTools.uproject -WaitMutex -NoHotReloadFromIDE -NoUBA
+2026-12-30T16:44:29 exit=0 elapsed=37.324s
+2026-12-30T16:44:29 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -G1EditorCheck -NoRestoreOpenAssetTabs -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\Editor.log -stdout -FullStdOutLogOutput
+2026-12-30T16:44:53 exit=0 elapsed=23.851s
+2026-12-30T16:44:53 python <repo>\Tests\check_g1.py editor <repo>\Saved\G1\20261230-164350-a8b8170a\Editor
+2026-12-30T16:44:53 exit=0 elapsed=0.208s
+2026-12-30T16:44:53 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -game -windowed -ResX=1920 -ResY=1080 -ForceRes -deterministic -fps=30 -A0Task=Stills -A0Mode=Cumulus -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\StillsCumulus.log -stdout -FullStdOutLogOutput
+2026-12-30T16:45:37 exit=0 elapsed=43.959s
+2026-12-30T16:45:37 python <repo>\Tests\check_g1.py stills <repo>\Saved\G1\20261230-164350-a8b8170a\Stills
+2026-12-30T16:45:39 exit=0 elapsed=1.532s
+2026-12-30T16:45:39 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -game -windowed -ResX=1920 -ResY=1080 -ForceRes -deterministic -fps=30 -A0Task=Movie -A0Mode=Cumulus -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\MovieCumulus.log -stdout -FullStdOutLogOutput
+2026-12-30T16:46:58 exit=0 elapsed=79.008s
+2026-12-30T16:46:58 python <repo>\Tests\check_motion.py <repo>\Saved\G1\20261230-164350-a8b8170a\Movie
+2026-12-30T16:46:59 exit=0 elapsed=1.395s
+2026-12-30T16:46:59 ffmpeg -framerate 30 -start_number 0 -i <repo>\Saved\G1\20261230-164350-a8b8170a\Movie\%04d.png -frames:v 360 -an -c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p -movflags +faststart <repo>\Saved\G1\20261230-164350-a8b8170a\G1_Cumulus.mp4
+2026-12-30T16:47:03 exit=0 elapsed=3.626s
+2026-12-30T16:47:03 ffmpeg -v error -xerror -i <repo>\Saved\G1\20261230-164350-a8b8170a\G1_Cumulus.mp4 -f null -
+2026-12-30T16:47:03 exit=0 elapsed=0.236s
+2026-12-30T16:47:03 python <repo>\Tests\check_g1_motion.py <repo>\Saved\G1\20261230-164350-a8b8170a\Movie
+2026-12-30T16:47:05 exit=0 elapsed=1.917s
+2026-12-30T16:47:05 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -game -windowed -ResX=1920 -ResY=1080 -ForceRes -deterministic -fps=30 -A0Task=Perf -A0Mode=None -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\PerfNone.log -stdout -FullStdOutLogOutput
+2026-12-30T16:47:29 exit=0 elapsed=24.236s
+2026-12-30T16:47:30 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -game -windowed -ResX=1920 -ResY=1080 -ForceRes -deterministic -fps=30 -A0Task=Perf -A0Mode=Arc -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\PerfArc.log -stdout -FullStdOutLogOutput
+2026-12-30T16:47:55 exit=0 elapsed=25.799s
+2026-12-30T16:47:55 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -game -windowed -ResX=1920 -ResY=1080 -ForceRes -deterministic -fps=30 -A0Task=Perf -A0Mode=MatchedArc -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\PerfMatchedArc.log -stdout -FullStdOutLogOutput
+2026-12-30T16:48:25 exit=0 elapsed=30.012s
+2026-12-30T16:48:25 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -game -windowed -ResX=1920 -ResY=1080 -ForceRes -deterministic -fps=30 -A0Task=Perf -A0Mode=Legacy -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\PerfLegacy.log -stdout -FullStdOutLogOutput
+2026-12-30T16:48:52 exit=0 elapsed=26.683s
+2026-12-30T16:48:52 <UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe <repo>\CloudTools.uproject /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -game -windowed -ResX=1920 -ResY=1080 -ForceRes -deterministic -fps=30 -A0Task=Perf -A0Mode=Cumulus -A0Run=20261230-164350-a8b8170a -abslog=<repo>\Saved\G1\20261230-164350-a8b8170a\PerfCumulus.log -stdout -FullStdOutLogOutput
+2026-12-30T16:49:23 exit=0 elapsed=30.603s
+None all trace 1080 0.0 0.0 0.0
+None all shadow 1080 0.0 0.0 0.0
+None all compose 1080 0.0 0.0 0.0
+None all cloud_sum 1080 0.0 0.0 0.0
+None all gpu 1080 1.68645 2.7965 4.2646
+None all wall 1080 3.01175 3.8786 6.7658
+None all local_MiB 1080 429.6445 429.8945 429.8945
+None all sky_capture 1080 0.0144 0.0292 0.0561
+None all delta_gpu 1080 0.0 0.0 0.0
+Arc all trace 1080 0.61775 1.9971 3.0076
+Arc all shadow 1080 0.0622 0.0701 2.0964
+Arc all compose 1080 0.0462 0.0555 1.9451
+Arc all cloud_sum 1080 0.73415 2.157 3.1197
+Arc all gpu 1080 3.6197 4.819 6.8729
+Arc all wall 1080 4.08955 5.6334 6.6805
+Arc all local_MiB 1080 436.2148 436.7148 436.7148
+Arc all sky_capture 1080 0.0157 0.0385 2.3619
+Arc all delta_gpu 1080 1.92285 3.1289000000000002 5.1602
+MatchedArc all trace 1080 2.3143 3.6495 5.2629
+MatchedArc all shadow 1080 0.0682 0.0765 2.8213
+MatchedArc all compose 1080 0.0481 0.0544 2.0024
+MatchedArc all cloud_sum 1080 2.61835 3.8739 5.4555
+MatchedArc all gpu 1080 5.0246 6.7643 8.7605
+MatchedArc all wall 1080 5.5736 7.3865 10.0355
+MatchedArc all local_MiB 1080 436.7148 437.7148 437.7148
+MatchedArc all sky_capture 1080 0.01575 0.1106 1.5676
+MatchedArc all delta_gpu 1080 3.3146 5.0405999999999995 7.027200000000001
+Legacy all trace 1080 0.9709 2.5108 4.4189
+Legacy all shadow 1080 0.0622 0.0756 3.972
+Legacy all compose 1080 0.0469 0.0533 4.1453
+Legacy all cloud_sum 1080 1.1149 2.7593 5.2539
+Legacy all gpu 1080 3.79905 5.5472 7.1049
+Legacy all wall 1080 4.3627 6.2409 7.6473
+Legacy all local_MiB 1080 436.5898 436.5898 436.5898
+Legacy all sky_capture 1080 0.0157 0.0562 4.4479
+Legacy all delta_gpu 1080 2.10565 3.8440000000000003 5.5043
+Cumulus all trace 1080 3.6658 6.3165 8.2074
+Cumulus all shadow 1080 0.067 0.0786 1.5664
+Cumulus all compose 1080 0.0483 0.0543 1.1771
+Cumulus all cloud_sum 1080 3.8105 6.443199999999999 8.3226
+Cumulus all gpu 1080 6.17485 8.7744 11.2446
+Cumulus all wall 1080 6.69355 9.3887 11.9674
+Cumulus all local_MiB 1080 436.7148 436.7148 436.7148
+Cumulus all sky_capture 1080 0.01595 0.1471 0.9823
+Cumulus all delta_gpu 1080 4.42785 6.9933 9.4832
+2026-12-30T16:49:23 Done <repo>\Saved\G1\20261230-164350-a8b8170a

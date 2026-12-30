@@ -1,0 +1,193 @@
+[
+  {
+    "mode": "None",
+    "sha256_original": "ece96f7fb59e3f20c06771d391585ae0e96c1772871d0efcd15c58e81b28a36a",
+    "rows": 2252,
+    "device_samples": 26,
+    "device_first": "2026/12/30 16:47:21.834",
+    "device_last": "2026/12/30 16:47:28.443",
+    "states": [
+      "P0"
+    ],
+    "min_median_max": {
+      "powerW": [
+        50.18,
+        99.475,
+        100.32
+      ],
+      "temperatureC": [
+        56.0,
+        61.0,
+        62.0
+      ],
+      "utilizationPct": [
+        65.0,
+        93.0,
+        94.0
+      ],
+      "cardMiB": [
+        5509.0,
+        5512.0,
+        5514.0
+      ],
+      "clockMHz": [
+        2595.0,
+        2771.0,
+        2775.0
+      ]
+    }
+  },
+  {
+    "mode": "Arc",
+    "sha256_original": "5697cf36317be673257e03f37208779630ca33eaf7bd907f5dee80380fc516e8",
+    "rows": 2252,
+    "device_samples": 34,
+    "device_first": "2026/12/30 16:47:45.813",
+    "device_last": "2026/12/30 16:47:54.533",
+    "states": [
+      "P0"
+    ],
+    "min_median_max": {
+      "powerW": [
+        60.69,
+        107.42,
+        108.74
+      ],
+      "temperatureC": [
+        61.0,
+        63.0,
+        65.0
+      ],
+      "utilizationPct": [
+        96.0,
+        97.0,
+        97.0
+      ],
+      "cardMiB": [
+        5096.0,
+        5101.0,
+        5196.0
+      ],
+      "clockMHz": [
+        2760.0,
+        2767.0,
+        2782.0
+      ]
+    }
+  },
+  {
+    "mode": "MatchedArc",
+    "sha256_original": "8ec2ee464b11f49e2041ea61c9150868581f74da4ec789149ef3c5fd25fe5433",
+    "rows": 2252,
+    "device_samples": 48,
+    "device_first": "2026/12/30 16:48:11.823",
+    "device_last": "2026/12/30 16:48:24.249",
+    "states": [
+      "P0"
+    ],
+    "min_median_max": {
+      "powerW": [
+        61.52,
+        115.73,
+        118.13
+      ],
+      "temperatureC": [
+        62.0,
+        65.0,
+        67.0
+      ],
+      "utilizationPct": [
+        97.0,
+        97.0,
+        98.0
+      ],
+      "cardMiB": [
+        5095.0,
+        5095.0,
+        5098.0
+      ],
+      "clockMHz": [
+        2730.0,
+        2745.0,
+        2767.0
+      ]
+    }
+  },
+  {
+    "mode": "Legacy",
+    "sha256_original": "58eaf9c8ec6e763ca66f22f6e2493ee7932edbda016f77e9057082e18c5c00da",
+    "rows": 2252,
+    "device_samples": 37,
+    "device_first": "2026/12/30 16:48:41.587",
+    "device_last": "2026/12/30 16:48:51.102",
+    "states": [
+      "P0"
+    ],
+    "min_median_max": {
+      "powerW": [
+        48.36,
+        112.7,
+        118.13
+      ],
+      "temperatureC": [
+        57.0,
+        65.0,
+        68.0
+      ],
+      "utilizationPct": [
+        30.0,
+        97.0,
+        98.0
+      ],
+      "cardMiB": [
+        5093.0,
+        5099.0,
+        5374.0
+      ],
+      "clockMHz": [
+        2625.0,
+        2767.0,
+        2767.0
+      ]
+    }
+  },
+  {
+    "mode": "Cumulus",
+    "sha256_original": "5b5ee3dc4841460aec1d9fec55711cd380790a16457459a91eb4037589ea3d7a",
+    "rows": 2252,
+    "device_samples": 58,
+    "device_first": "2026/12/30 16:49:06.994",
+    "device_last": "2026/12/30 16:49:22.054",
+    "states": [
+      "P0",
+      "P1"
+    ],
+    "min_median_max": {
+      "powerW": [
+        40.89,
+        123.15,
+        127.06
+      ],
+      "temperatureC": [
+        56.0,
+        66.0,
+        68.0
+      ],
+      "utilizationPct": [
+        23.0,
+        98.0,
+        98.0
+      ],
+      "cardMiB": [
+        5133.0,
+        5159.0,
+        5234.0
+      ],
+      "clockMHz": [
+        2040.0,
+        2737.0,
+        2752.0
+      ]
+    }
+  }
+]

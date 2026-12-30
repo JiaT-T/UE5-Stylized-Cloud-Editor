@@ -1,0 +1,18 @@
+{
+  "sha": "a8b8170a9ac73165da5dfdb20e0f5931c8f17667",
+  "run": "20261230-164923-a8b8170a",
+  "action": "all",
+  "clean": false,
+  "source_changes": "",
+  "ue": {
+    "MajorVersion": 5,
+    "MinorVersion": 9,
+    "PatchVersion": 0,
+    "Changelist": 61469031,
+    "CompatibleChangelist": 0,
+    "IsLicenseeVersion": 0,
+    "IsPromotedBuild": 1,
+    "BranchName": "++UE5+Release-5.9"
+  },
+  "python": "3.14.7"
+}

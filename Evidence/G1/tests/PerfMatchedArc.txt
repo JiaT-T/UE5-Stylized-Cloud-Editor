@@ -1,0 +1,84 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+[2026.12.30-08.47.58:151][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-08.47.58:718][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.30-08.47.58:728][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.30-08.47.58:728][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.30-08.47.58:759][  0]LogD3D12RHI: Display: Creating D3D12 RHI with Max Feature Level SM6
+[2026.12.30-08.48.09:371][  0]LogModuleManager: InternalLoadLibrary: 'StylizedCloudRuntime' ('Plugins/StylizedCloud/Binaries/Win64/UnrealEditor-StylizedCloudRuntime.dll')
+[2026.12.30-08.48.09:371][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-08.48.10:601][  0]LogLoad: LoadMap: /Game/Examples/G1?Name=Player
+[2026.12.30-08.48.10:668][  0]LogLoad: Game class is 'G1GameMode'
+[2026.12.30-08.48.10:683][  0]LogTemp: Display: [G1] MatchedArc mask=T_Arc height=1.20 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-08.48.10:685][  0]LogTemp: Display: [A0] sg.ViewDistanceQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.AntiAliasingQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.ShadowQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.GlobalIlluminationQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.ReflectionQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.PostProcessQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.TextureQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.EffectsQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.FoliageQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.ShadingQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] sg.LandscapeQuality=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.ScreenPercentage=100
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.DynamicRes.OperationMode=0
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.HDR.EnableHDROutput=0
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VSync=0
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] t.MaxFPS=0
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.AntiAliasingMethod=2
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud.SampleMinCount=12
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud.DistanceToSampleMaxCount=4
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud.ViewRaySampleMaxCount=128
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud.Shadow.ViewRaySampleMaxCount=16
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud.ReflectionRaySampleMaxCount=32
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud.Shadow.ReflectionRaySampleMaxCount=8
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricCloud.ShadowMap.RaySampleMaxCount=64
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.Mode=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.PreferAsyncCompute=0
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.ReprojectionBoxConstraint=0
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.MinimumDistanceKmToEnableReprojection=0
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.UpsamplingMode=4
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.AllowOcclusionQueries=true
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.HZBOcclusion=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] r.GPUCsvStatsEnabled=1
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] tracingMaxKm=14.00 shadowMaxKm=15.00 stop=0.005
+[2026.12.30-08.48.10:686][  0]LogTemp: Display: [A0] start task=Perf mode=MatchedArc fixedDt=0.033333 sun=P=-38.000000 Y=34.000000 R=0.000000 base=1.30 height=1.20 samples=1.0 shadow=1.0
+[2026.12.30-08.48.11:332][  3]LogTemp: Display: [A0] viewport=1920x1080
+[2026.12.30-08.48.11:675][ 65]LogTemp: Display: [A0] frame=64 run=1 warmup
+[2026.12.30-08.48.13:717][425]LogTemp: Display: [A0] frame=424 run=1 measure
+[2026.12.30-08.48.15:790][785]LogTemp: Display: [A0] frame=784 run=2 warmup
+[2026.12.30-08.48.17:844][145]LogTemp: Display: [A0] frame=1144 run=2 measure
+[2026.12.30-08.48.19:896][505]LogTemp: Display: [A0] frame=1504 run=3 warmup
+[2026.12.30-08.48.21:980][865]LogTemp: Display: [A0] frame=1864 run=3 measure
+[2026.12.30-08.48.24:257][263]LogCsvProfiler: Display: Capture Ended. Writing CSV to file : Saved/G1/20261230-164350-a8b8170a/Perf/MatchedArc.csv
+[2026.12.30-08.48.24:373][288]LogTemp: Display: [A0] complete task=Perf mode=MatchedArc
+[2026.12.30-08.48.25:415][289]LogExit: Exiting.
+
+Full log scan: 0 errors, 0 failed ensures. Warnings: 25
+[2026.12.30-08.47.59:286][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.30-08.48.09:604][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.30-08.48.10:598][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ActorLayersWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:598][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:598][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertHeaderWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:598][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'UObjectLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:598][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'FolderCompatibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DiskSizeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ItemAttributeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ItemAttributeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataItemTypeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataVirtualPathWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetNameWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'StaticMeshTrianglesWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedHeaderConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'SocketWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'TypeInfoWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.48.10:599][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'VisibilityWidgetConstructor' as purpose '0' isn't registered.

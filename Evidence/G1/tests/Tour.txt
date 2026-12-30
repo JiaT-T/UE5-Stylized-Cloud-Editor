@@ -1,0 +1,16 @@
+launcher SHA f6196c40cc5c1de280d707e71f86a48c3813cf7b
+Launcher: open -> /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging
+Launcher: view -> /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -game -windowed -ResX=1920 -ResY=1080 -ForceRes -A0Mode=Cumulus -A0View=5 -A0Task=View -G1Sun=C
+Launcher: view --view 6 --sun D -> /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -game -windowed -ResX=1920 -ResY=1080 -ForceRes -A0Mode=Cumulus -A0View=6 -A0Task=View -G1Sun=D
+Launcher: tour -> /Game/Examples/G1 -d3d12 -nosplash -nop4 -NoLiveCoding -NoMessaging -NoUdpMessaging -game -windowed -ResX=1920 -ResY=1080 -ForceRes -A0Mode=Cumulus -A0View=1 -A0Task=Tour -G1Sun=A
+Real Tour launch, extra flags: -unattended -NoCrashDialog -RenderOffscreen -NoSound -culture=en -ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False -seconds=14 -abslog=<repo>/Saved/G1/TourSmoke.log
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+[2026.12.30-08.53.21:792][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-08.53.33:469][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-08.53.35:206][  0]LogLoad: LoadMap: /Game/Examples/G1?Name=Player
+[2026.12.30-08.53.35:266][  0]LogLoad: Game class is 'G1GameMode'
+[2026.12.30-08.53.35:279][  0]LogTemp: Display: [G1] Cumulus mask=T_Crown height=2.56 density=1.00 scale=1.00 erosion=1.00 seed=2 scattering=0.685 visible=1 originX=0.0 material=MID_M_Cumulus_0
+[2026.12.30-08.53.49:989][128]LogCore: Engine exit requested (reason: Win RequestExit)
+[2026.12.30-08.53.49:996][129]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.30-08.53.51:227][129]LogExit: Exiting.
+Exit=0, 0 errors or failed ensures.

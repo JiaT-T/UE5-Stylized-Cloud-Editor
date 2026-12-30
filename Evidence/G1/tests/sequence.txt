@@ -1,0 +1,5 @@
+359 adjacent pairs, 192 x 108 box average, 8-bit luma MAE
+0 359 peak (MAE, frame) [(3.073, 189), (3.002, 186), (2.976, 191), (2.958, 188), (2.951, 187)]
+145 190 peak (MAE, frame) [(3.073, 189), (3.002, 186), (2.958, 188), (2.951, 187), (2.911, 190)]
+300 359 peak (MAE, frame) [(0.842, 301), (0.808, 303), (0.802, 302), (0.765, 304), (0.75, 305)]
+No whole-frame jump detected. Inspect the original video for local shimmer and ghosting.

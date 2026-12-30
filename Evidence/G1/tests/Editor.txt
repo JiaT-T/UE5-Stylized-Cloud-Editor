@@ -1,0 +1,25 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+[2026.12.30-08.44.32:237][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-08.44.32:238][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.30-08.44.32:824][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.30-08.44.32:825][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.30-08.44.32:848][  0]LogD3D12RHI: Display: Creating D3D12 RHI with Max Feature Level SM6
+[2026.12.30-08.44.42:937][  0]LogModuleManager: InternalLoadLibrary: 'StylizedCloudRuntime' ('Plugins/StylizedCloud/Binaries/Win64/UnrealEditor-StylizedCloudRuntime.dll')
+[2026.12.30-08.44.42:937][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-08.44.45:464][  0]LogModuleManager: InternalLoadLibrary: 'StylizedCloudEditor' ('Plugins/StylizedCloud/Binaries/Win64/UnrealEditor-StylizedCloudEditor.dll')
+[2026.12.30-08.44.45:467][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.30-08.44.45:765][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2026.12.30-08.44.46:731][  0]LogTemp: Display: [G1Editor] Default material=MID_M_Cumulus_0 mask=T_Crown height=2.56 density=1.00 visible=1
+[2026.12.30-08.44.48:126][ 79]LogTemp: Display: [T01] viewport=1314x567 Saved/G1/20261230-164350-a8b8170a/Editor/Default.png
+[2026.12.30-08.44.48:133][ 80]LogTemp: Display: [G1Editor] Thin material=MID_M_Cumulus_0 mask=T_Crown height=1.20 density=1.00 visible=1
+[2026.12.30-08.44.48:846][159]LogTemp: Display: [T01] viewport=1314x567 Saved/G1/20261230-164350-a8b8170a/Editor/Thin.png
+[2026.12.30-08.44.48:854][160]LogTemp: Display: [G1Editor] NoCloud material=MID_M_Cumulus_0 mask=T_Crown height=1.20 density=0.00 visible=0
+[2026.12.30-08.44.49:560][239]LogTemp: Display: [T01] viewport=1314x567 Saved/G1/20261230-164350-a8b8170a/Editor/NoCloud.png
+[2026.12.30-08.44.49:567][240]LogTemp: Display: [G1Editor] Restored material=MID_M_Cumulus_0 mask=T_Crown height=2.56 density=1.00 visible=1
+[2026.12.30-08.44.50:280][319]LogTemp: Display: [T01] viewport=1314x567 Saved/G1/20261230-164350-a8b8170a/Editor/Restored.png
+[2026.12.30-08.44.50:281][319]LogTemp: Display: [T01] EditorCheck PASS
+[2026.12.30-08.44.52:875][320]LogExit: Exiting.
+
+Full log scan: 0 errors, 0 failed ensures. Warnings: 2
+[2026.12.30-08.44.33:352][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.30-08.44.43:233][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None

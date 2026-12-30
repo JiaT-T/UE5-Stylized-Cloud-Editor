@@ -1,0 +1,123 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+[2026.12.30-08.50.16:174][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.30-08.50.16:762][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.30-08.50.16:772][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.30-08.50.16:772][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.30-08.50.16:798][  0]LogD3D12RHI: Display: Creating D3D12 RHI with Max Feature Level SM6
+[2026.12.30-08.50.26:933][  0]LogModuleManager: InternalLoadLibrary: 'StylizedCloudRuntime' ('Plugins/StylizedCloud/Binaries/Win64/UnrealEditor-StylizedCloudRuntime.dll')
+[2026.12.30-08.50.26:933][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.30-08.50.28:210][  0]LogLoad: LoadMap: /Game/Examples/A0?Name=Player
+[2026.12.30-08.50.28:286][  0]LogLoad: Game class is 'A0GameMode'
+[2026.12.30-08.50.28:301][  0]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [G0] mode=None visible=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.ViewDistanceQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.AntiAliasingQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.ShadowQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.GlobalIlluminationQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.ReflectionQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.PostProcessQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.TextureQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.EffectsQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.FoliageQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.ShadingQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] sg.LandscapeQuality=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.ScreenPercentage=100
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.DynamicRes.OperationMode=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.HDR.EnableHDROutput=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VSync=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] t.MaxFPS=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.AntiAliasingMethod=2
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud.SampleMinCount=12
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud.DistanceToSampleMaxCount=4
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud.ViewRaySampleMaxCount=128
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud.Shadow.ViewRaySampleMaxCount=16
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud.ReflectionRaySampleMaxCount=32
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud.Shadow.ReflectionRaySampleMaxCount=8
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricCloud.ShadowMap.RaySampleMaxCount=64
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.Mode=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.PreferAsyncCompute=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.ReprojectionBoxConstraint=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.MinimumDistanceKmToEnableReprojection=0
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.VolumetricRenderTarget.UpsamplingMode=4
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.AllowOcclusionQueries=true
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.HZBOcclusion=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] r.GPUCsvStatsEnabled=1
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] tracingMaxKm=14.00 shadowMaxKm=15.00 stop=0.005
+[2026.12.30-08.50.28:304][  0]LogTemp: Display: [A0] start task=Stills mode=Arc fixedDt=0.033333 sun=P=-38.000000 Y=34.000000 R=0.000000 base=1.30 height=1.20 samples=1.0 shadow=1.0
+[2026.12.30-08.50.28:858][  3]LogTemp: Display: [A0] viewport=1920x1080
+[2026.12.30-08.50.29:172][ 96]LogTemp: Display: [A0] shot=None_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.29:677][100]LogTemp: Display: [G0] mode=None visible=0
+[2026.12.30-08.50.29:975][196]LogTemp: Display: [A0] shot=None_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.30:102][200]LogTemp: Display: [G0] mode=None visible=0
+[2026.12.30-08.50.30:387][296]LogTemp: Display: [A0] shot=None_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.30:520][300]LogTemp: Display: [G0] mode=None visible=0
+[2026.12.30-08.50.30:805][396]LogTemp: Display: [A0] shot=None_4_A.png eye=X=0.000 Y=0.000 Z=2700000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.30:954][400]LogTemp: Display: [G0] mode=Native material=/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud_Inst.m_SimpleVolumetricCloud_Inst mask=None visible=1
+[2026.12.30-08.50.31:741][496]LogTemp: Display: [A0] shot=Native_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.31:929][500]LogTemp: Display: [G0] mode=Native material=/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud_Inst.m_SimpleVolumetricCloud_Inst mask=None visible=1
+[2026.12.30-08.50.32:594][596]LogTemp: Display: [A0] shot=Native_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.32:746][600]LogTemp: Display: [G0] mode=Native material=/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud_Inst.m_SimpleVolumetricCloud_Inst mask=None visible=1
+[2026.12.30-08.50.33:278][696]LogTemp: Display: [A0] shot=Native_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.33:418][700]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+[2026.12.30-08.50.33:866][796]LogTemp: Display: [A0] shot=Circle_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.34:026][800]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+[2026.12.30-08.50.34:389][896]LogTemp: Display: [A0] shot=Circle_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.34:550][900]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+[2026.12.30-08.50.34:884][996]LogTemp: Display: [A0] shot=Circle_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.35:049][  0]LogTemp: Display: [G0] mode=Circle material=/StylizedCloud/G0/MI_Circle.MI_Circle mask=T_Circle visible=1
+[2026.12.30-08.50.35:378][ 96]LogTemp: Display: [A0] shot=Circle_4_A.png eye=X=0.000 Y=0.000 Z=2700000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.35:514][100]LogTemp: Display: [G0] mode=Square material=/StylizedCloud/G0/MI_Square.MI_Square mask=T_Square visible=1
+[2026.12.30-08.50.35:864][196]LogTemp: Display: [A0] shot=Square_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.36:022][200]LogTemp: Display: [G0] mode=Square material=/StylizedCloud/G0/MI_Square.MI_Square mask=T_Square visible=1
+[2026.12.30-08.50.36:387][296]LogTemp: Display: [A0] shot=Square_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.36:549][300]LogTemp: Display: [G0] mode=Square material=/StylizedCloud/G0/MI_Square.MI_Square mask=T_Square visible=1
+[2026.12.30-08.50.36:889][396]LogTemp: Display: [A0] shot=Square_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.37:047][400]LogTemp: Display: [G0] mode=Square material=/StylizedCloud/G0/MI_Square.MI_Square mask=T_Square visible=1
+[2026.12.30-08.50.37:377][496]LogTemp: Display: [A0] shot=Square_4_A.png eye=X=0.000 Y=0.000 Z=2700000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.37:515][500]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.37:875][596]LogTemp: Display: [A0] shot=Arc_1_A.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.38:039][600]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.38:408][696]LogTemp: Display: [A0] shot=Arc_2_A.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.38:573][700]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.38:911][796]LogTemp: Display: [A0] shot=Arc_3_A.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.39:063][800]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.39:417][896]LogTemp: Display: [A0] shot=Arc_4_A.png eye=X=0.000 Y=0.000 Z=2700000.000 sun=P=-38.000000 Y=34.000000 R=0.000000
+[2026.12.30-08.50.39:554][900]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.39:905][996]LogTemp: Display: [A0] shot=Arc_1_B.png eye=X=-680000.000 Y=0.000 Z=16000.000 sun=P=-19.000000 Y=157.000000 R=-0.000000
+[2026.12.30-08.50.40:066][  0]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.40:435][ 96]LogTemp: Display: [A0] shot=Arc_2_B.png eye=X=-385000.000 Y=-550000.000 Z=310000.000 sun=P=-19.000000 Y=157.000000 R=-0.000000
+[2026.12.30-08.50.40:603][100]LogTemp: Display: [G0] mode=Arc material=/StylizedCloud/G0/MI_Arc.MI_Arc mask=T_Arc visible=1
+[2026.12.30-08.50.40:934][196]LogTemp: Display: [A0] shot=Arc_3_B.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-19.000000 Y=157.000000 R=-0.000000
+[2026.12.30-08.50.41:090][200]LogTemp: Display: [G0] mode=None visible=0
+[2026.12.30-08.50.41:365][296]LogTemp: Display: [A0] shot=None_3_B.png eye=X=0.000 Y=0.000 Z=1120000.000 sun=P=-19.000000 Y=157.000000 R=-0.000000
+[2026.12.30-08.50.41:464][300]LogTemp: Display: [A0] complete task=Stills mode=Arc
+[2026.12.30-08.50.42:800][301]LogExit: Exiting.
+
+Full log scan: 0 errors, 0 failed ensures. Warnings: 25
+[2026.12.30-08.50.17:306][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.30-08.50.27:188][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.30-08.50.28:207][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ActorLayersWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:207][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:207][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AlertHeaderWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:207][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'UObjectLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:207][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'FolderCompatibilityWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DiskSizeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ItemAttributeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'ItemAttributeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataItemTypeWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataLabelWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetDataVirtualPathWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'AssetNameWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'DynamicAssetDataColumnBaseWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'StaticMeshTrianglesWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'OutlinerUnsavedHeaderConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'SocketWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'TypeInfoWidgetConstructor' as purpose '0' isn't registered.
+[2026.12.30-08.50.28:208][  0]LogEditorDataStorageUI: Warning: Unable to register widget factory 'VisibilityWidgetConstructor' as purpose '0' isn't registered.

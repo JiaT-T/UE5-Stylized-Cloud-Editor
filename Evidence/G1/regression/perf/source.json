@@ -1,0 +1,116 @@
+[
+  {
+    "mode": "None",
+    "sha256_original": "58f166a99f2de099824c49b9d7ba54b3652769efeeafba64991718f27d12383d",
+    "rows": 2252,
+    "device_samples": 24,
+    "device_first": "2026/12/30 16:50:58.218",
+    "device_last": "2026/12/30 16:51:04.299",
+    "states": [
+      "P0"
+    ],
+    "min_median_max": {
+      "powerW": [
+        61.54,
+        101.29,
+        104.81
+      ],
+      "temperatureC": [
+        60.0,
+        62.0,
+        63.0
+      ],
+      "utilizationPct": [
+        89.0,
+        94.0,
+        96.0
+      ],
+      "cardMiB": [
+        5183.0,
+        5207.0,
+        5436.0
+      ],
+      "clockMHz": [
+        2760.0,
+        2767.0,
+        2775.0
+      ]
+    }
+  },
+  {
+    "mode": "Native",
+    "sha256_original": "943f9d383c4a5dec0c93248059c0dba49b5cab2dfc0bb85859e51e7b9bf38024",
+    "rows": 2252,
+    "device_samples": 53,
+    "device_first": "2026/12/30 16:51:20.194",
+    "device_last": "2026/12/30 16:51:33.939",
+    "states": [
+      "P0"
+    ],
+    "min_median_max": {
+      "powerW": [
+        94.74,
+        128.83,
+        132.48
+      ],
+      "temperatureC": [
+        64.0,
+        67.0,
+        70.0
+      ],
+      "utilizationPct": [
+        98.0,
+        98.0,
+        98.0
+      ],
+      "cardMiB": [
+        5189.0,
+        5193.0,
+        5373.0
+      ],
+      "clockMHz": [
+        2737.0,
+        2745.0,
+        2760.0
+      ]
+    }
+  },
+  {
+    "mode": "Arc",
+    "sha256_original": "7098c5db68be76d517f1e944aeae306973bebfa489dab922c6882cb849828547",
+    "rows": 2252,
+    "device_samples": 30,
+    "device_first": "2026/12/30 16:51:51.228",
+    "device_last": "2026/12/30 16:51:58.894",
+    "states": [
+      "P0"
+    ],
+    "min_median_max": {
+      "powerW": [
+        61.8,
+        114.13,
+        115.53
+      ],
+      "temperatureC": [
+        63.0,
+        65.0,
+        67.0
+      ],
+      "utilizationPct": [
+        96.0,
+        97.0,
+        97.0
+      ],
+      "cardMiB": [
+        5209.0,
+        5210.0,
+        5218.0
+      ],
+      "clockMHz": [
+        2760.0,
+        2767.0,
+        2767.0
+      ]
+    }
+  }
+]
