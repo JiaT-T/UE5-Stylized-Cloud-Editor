@@ -6,7 +6,7 @@
 
 [本地验收页](Evidence/G3/index.html) · [53 秒录屏](Evidence/G3/video/G3_Summit.mp4) · [三机位与测试矩阵](Evidence/G3/report.md) · [操作说明](docs/G3绕山云带.md) · [复测](Tests/README.md)
 
-G3-05 等待负责人确认构图。首次检出需按下方说明拉取 LFS 文件并编译。
+G3-05 已于 2026-12-31 通过负责人验收。首次检出需按下方说明拉取 LFS 文件并编译。
 
 ## G2 · 试画一朵云
 
@@ -60,4 +60,4 @@ python Tests/g0.py view --mode Arc --view 2 --sun B
 
 ## 开发交接
 
-先读 [AGENTS.md](AGENTS.md)、[开发路线与验收](docs/开发路线与验收.md) 和 [当前进度](docs/当前进度.md)，再用 `git rev-parse --show-toplevel`、`git status -sb` 和 `git log -3 --oneline` 核对仓库。G1、G2 已验收，G3 自测已交付，等待负责人确认绕峰构图。
+先读 [AGENTS.md](AGENTS.md)、[开发路线与验收](docs/开发路线与验收.md) 和 [当前进度](docs/当前进度.md)，再用 `git rev-parse --show-toplevel`、`git status -sb` 和 `git log -3 --oneline` 核对仓库。G1、G2、G3 已验收。G4 暂停，等待负责人提供三套风格参考图并授权启动。
