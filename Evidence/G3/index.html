@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绕山云带 · G3 验收</title>
+<style>
+:root{color-scheme:dark;--bg:#0c141c;--line:#2b4152;--ink:#e8eff7;--sub:#a5bacb;--mint:#8fe5d0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}
+main{width:min(1340px,92%);margin:0 auto;padding:30px 0 56px}
+header,footer,.row{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+header,footer{border-bottom:1px solid var(--line);padding:12px 0}
+footer{margin-top:48px;border-top:1px solid var(--line);border-bottom:none}
+small,nav,p,footer{color:var(--sub);font-size:14px}small{letter-spacing:.06em}
+a{color:var(--mint);text-underline-offset:4px}nav a{margin-right:18px}
+strong{color:var(--mint);font-weight:550}h1,h2,p,figure{margin:0}
+h1{font-size:clamp(32px,4vw,52px);margin-top:24px;letter-spacing:.07em}
+h2{font-size:24px;margin-bottom:6px}section{margin-top:42px}
+.watch{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:26px;align-items:center;margin:20px 0 10px}
+video,img{display:block;width:100%;aspect-ratio:16/9;background:#142230;border-radius:5px}
+aside{display:grid;gap:6px}
+button{appearance:none;border:1px solid var(--line);background:#101e29;color:var(--ink);font:inherit;font-size:15px;cursor:pointer;border-radius:5px;padding:10px 14px;text-align:left}
+button:hover,button[aria-pressed="true"]{border-color:var(--mint);color:var(--mint);background:#183538}
+time{color:var(--mint);font:13px Consolas,monospace;margin-right:12px}
+.grid{margin:16px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+figure a{display:block}figure a:hover img{outline:2px solid var(--mint)}figcaption{margin-top:7px;font-size:15px}
+.picker{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+#compare{display:block;margin:auto;max-width:1024px}
+@media(max-width:960px){.watch{display:block}aside{margin-top:12px;grid-template-columns:repeat(2,minmax(0,1fr))}button{padding:8px;font-size:14px}}
+@media(max-width:680px){.grid{grid-template-columns:1fr}main{padding-top:6px}time{display:block}section{margin-top:28px}}
+</style>
+<main>
+<header><small><strong>CLOUD TOOLS</strong>　/　G3　·　UE 5.9　·　e818de9</small><nav><a href="#angles">三机位</a><a href="#lighting">同机位对照</a><a href="#undo">混合编辑</a><a href="report.md">测试报告</a></nav></header>
+<div class="row"><h1>绕山云带</h1><small>等待负责人确认构图</small></div>
+<p>从一张空白地图开始。在积云画布上沿山腰放点，拉开弧线，再闭合成环。</p>
+<div class="watch">
+<video id="film" controls preload="metadata" playsinline poster="images/Rear.png" src="video/G3_Summit.mp4"></video>
+<aside aria-label="跳转到操作">
+<button data-n="0"><time>00:00</time>空白山峰 · 放点</button>
+<button data-n="216"><time>00:09</time>拖动第 3 点</button>
+<button data-n="282"><time>00:11</time>局部加宽与调强</button>
+<button data-n="380"><time>00:15</time>闭合 · 切换机位</button>
+<button data-n="648"><time>00:27</time>环绕山峰一周</button>
+<button data-n="984"><time>00:41</time>叠加手绘云团</button>
+<button data-n="1100"><time>00:45</time>删除云带 · 撤销</button>
+</aside>
+</div>
+<p><a href="video/G3_Summit.mp4">打开完整录像</a>　UE 编辑器离屏实录 · Slate 自动输入 · 连续 1272 帧 · 1920 × 1080 · 24 fps 回放 · 无声。帧序连续，播放时长不用于测量交互延迟。</p>
+<section id="angles">
+<h2>同一条云环，三个机位</h2>
+<p>观察云带如何挡住近侧山腰，又如何消失在远侧山体后方。单击任意图查看视频编码前的 PNG 原图。</p>
+<div class="grid">
+<figure><a href="images/Ground.png"><img src="images/Ground.png" alt="地面仰视"></a><figcaption>地面仰视</figcaption></figure>
+<figure><a href="images/Rear.png"><img src="images/Rear.png" alt="侧后方"></a><figcaption>侧后方</figcaption></figure>
+<figure><a href="images/High.png"><img src="images/High.png" alt="高处俯看"></a><figcaption>高处俯看</figcaption></figure>
+</div>
+</section>
+<section id="lighting">
+<h2>固定视点，逐项改动</h2>
+<p>独立打开 G3_Ring。以下每张只改变基准中的一项，保持相机与遮罩相同。</p>
+<div class="picker">
+<button data-img="Base" aria-pressed="true">基准 · 底高 1.38 km，厚 1.65 km</button>
+<button data-img="Raised" aria-pressed="false">底高 1.95 km</button>
+<button data-img="Thin" aria-pressed="false">厚度 0.95 km</button>
+<button data-img="Relit" aria-pressed="false">太阳俯仰 −22°，偏航 −48°</button>
+</div>
+<a href="images/Base.png" id="compare"><img src="images/Base.png" alt="基准云环"></a>
+</section>
+<section id="undo">
+<h2>删除样条，还原手绘部分</h2>
+<p>看左下方的手绘笔划和侧栏灰度图。撤销后应回到两者叠加的状态。</p>
+<div class="grid">
+<figure><a href="images/Paint.png"><img src="images/Paint.png" loading="lazy" alt="笔刷覆盖云带"></a><figcaption>笔刷覆盖云带</figcaption></figure>
+<figure><a href="images/Delete.png"><img src="images/Delete.png" loading="lazy" alt="仅余手绘云团"></a><figcaption>仅余手绘云团</figcaption></figure>
+<figure><a href="images/Restored.png"><img src="images/Restored.png" loading="lazy" alt="撤销恢复云带"></a><figcaption>撤销恢复云带</figcaption></figure>
+</div>
+</section>
+<footer><div>在工程根目录双击 <strong>打开绕山云带.cmd</strong>，进入俯视，拖动圆点。按 F 看净景。</div>
+<nav><a href="../../docs/G3绕山云带.md">操作说明</a><a href="geometry/points.csv">坐标</a><a href="geometry/iou.csv">IoU</a><a href="perf/summary.csv">性能</a></nav></footer>
+</main>
+<script>
+const film = document.querySelector('#film')
+const chapters = Array.from(document.querySelectorAll('button[data-n]'))
+for (const button of chapters) button.onclick = () => {
+  film.currentTime = Number(button.dataset.n)/24
+  film.play()
+}
+film.ontimeupdate = () => {
+  const n = film.currentTime*24
+  chapters.forEach((button,i) => button.setAttribute('aria-pressed',
+    n >= +button.dataset.n && (i+1===chapters.length || n < +chapters[i+1].dataset.n)))
+}
+const compare = document.querySelector('#compare')
+const buttons = document.querySelectorAll('button[data-img]')
+for (const button of buttons) button.onclick = () => {
+  buttons.forEach(b => b.setAttribute('aria-pressed',b===button))
+  compare.href = 'images/'+button.dataset.img+'.png'
+  compare.firstElementChild.src = compare.href
+  compare.firstElementChild.alt = button.textContent
+}
+</script>
+</html>

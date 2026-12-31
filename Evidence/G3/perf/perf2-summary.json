@@ -1,0 +1,34 @@
+{
+  "updates": 105,
+  "cpu_raster_bind_ms": {
+    "median": 9.6646,
+    "p95": 11.6975,
+    "maximum": 12.4012
+  },
+  "input_gpu_observed_ms": {
+    "median": 52.1347,
+    "p95": 59.4787,
+    "maximum": 78.0041
+  },
+  "p95_pass": true,
+  "sample_ms": {
+    "median": 0.0109,
+    "p95": 0.0186,
+    "maximum": 0.0246
+  },
+  "raster_ms": {
+    "median": 2.9992,
+    "p95": 3.4866,
+    "maximum": 4.2886
+  },
+  "combine_ms": {
+    "median": 2.6646,
+    "p95": 2.834,
+    "maximum": 2.9813
+  },
+  "pack_upload_bind_ms": {
+    "median": 3.9486,
+    "p95": 5.6742,
+    "maximum": 6.1378
+  }
+}

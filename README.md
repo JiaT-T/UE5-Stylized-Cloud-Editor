@@ -1,10 +1,18 @@
 # UE5 风格化体积云编辑器
 
+## G3 · 绕山云带
+
+双击 [打开绕山云带.cmd](打开绕山云带.cmd) 改现成的环，或用 [打开空白山峰.cmd](打开空白山峰.cmd) 从零绘制。在 UE 内可直接打开 **Examples → G3_C**，点 **工具 → 积云画布 Cloud Painter**。切到 **俯视 → ＋ 云带**，绕山点 7 个点，拖圆点并调本点宽度，点 **闭合**。按 **F** 看净景，右键环绕。
+
+[本地验收页](Evidence/G3/index.html) · [53 秒录屏](Evidence/G3/video/G3_Summit.mp4) · [三机位与测试矩阵](Evidence/G3/report.md) · [操作说明](docs/G3绕山云带.md) · [复测](Tests/README.md)
+
+G3-05 等待负责人确认构图。首次检出需按下方说明拉取 LFS 文件并编译。
+
 ## G2 · 试画一朵云
 
 本机双击 [打开积云画布.cmd](打开积云画布.cmd)。也可直接在 UE 5.9 打开 **Content → Examples → G2**，点 **工具 → 积云画布 Cloud Painter**。新检出先按下方说明拉取 LFS 资产并构建编辑器。
 
-在网格内左键拖画，点 **橡皮** 擦掉一半，再按 **Ctrl+Z**。画第二朵前点 **＋ 新云团**。G2-06 已于 2026-12-31 通过负责人验收。
+在网格内左键拖画，点 **橡皮** 擦掉一半，再按 **Ctrl+Z**。画第二朵前点 **＋ 云团**。G2-06 已于 2026-12-31 通过负责人验收。
 
 [操作说明](docs/G2积云画布.md) · [连续实录](Evidence/G2/video/G2_Painter.mp4) · [测试、原图与响应时间](Evidence/G2/report.md) · [逐项记录](docs/验收记录.md)
 
@@ -52,4 +60,4 @@ python Tests/g0.py view --mode Arc --view 2 --sun B
 
 ## 开发交接
 
-先读 [AGENTS.md](AGENTS.md)、[开发路线与验收](docs/开发路线与验收.md) 和 [当前进度](docs/当前进度.md)，再用 `git rev-parse --show-toplevel`、`git status -sb` 和 `git log -3 --oneline` 核对仓库。G1、G2 已验收，G3 暂未启动。
+先读 [AGENTS.md](AGENTS.md)、[开发路线与验收](docs/开发路线与验收.md) 和 [当前进度](docs/当前进度.md)，再用 `git rev-parse --show-toplevel`、`git status -sb` 和 `git log -3 --oneline` 核对仓库。G1、G2 已验收，G3 自测已交付，等待负责人确认绕峰构图。

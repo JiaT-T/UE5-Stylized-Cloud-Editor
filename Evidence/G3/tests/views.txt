@@ -1,0 +1,24 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.29.08:957][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.29.08:957][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.29.09:556][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.29.09:557][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.29.09:557][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.29.10:118][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.29.20:534][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.29.20:840][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.29.23:083][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.29.23:398][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2026.12.31-02.29.25:547][ 63]LogTemp: Display: [G3] press Rear frame=18
+[2026.12.31-02.29.26:064][125]LogTemp: Display: [G3] Base n=80 mask=3c5a4639 source=7f3d1d3d base=1.380 height=1.650 pitch=-13.00 yaw=152.00 eye_cm=X=736431.954 Y=-391567.816 Z=388308.101
+[2026.12.31-02.29.26:220][125]LogTemp: Display: [G3] capture Base 1920x1080
+[2026.12.31-02.29.26:641][175]LogTemp: Display: [G3] Raised n=130 mask=3c5a4639 source=7f3d1d3d base=1.950 height=1.650 pitch=-13.00 yaw=152.00 eye_cm=X=736431.954 Y=-391567.816 Z=388308.101
+[2026.12.31-02.29.26:789][175]LogTemp: Display: [G3] capture Raised 1920x1080
+[2026.12.31-02.29.27:208][225]LogTemp: Display: [G3] Thin n=180 mask=3c5a4639 source=7f3d1d3d base=1.380 height=0.950 pitch=-13.00 yaw=152.00 eye_cm=X=736431.954 Y=-391567.816 Z=388308.101
+[2026.12.31-02.29.27:350][225]LogTemp: Display: [G3] capture Thin 1920x1080
+[2026.12.31-02.29.27:390][230]LogTemp: Display: [G3] sun P=-34.000000 Y=88.000000 R=-0.000000 -> P=-22.000000 Y=-48.000000 R=-0.000000
+[2026.12.31-02.29.27:769][275]LogTemp: Display: [G3] Relit n=230 mask=3c5a4639 source=7f3d1d3d base=1.380 height=1.650 pitch=-13.00 yaw=152.00 eye_cm=X=736431.954 Y=-391567.816 Z=388308.101
+[2026.12.31-02.29.27:924][275]LogTemp: Display: [G3] capture Relit 1920x1080
+[2026.12.31-02.29.27:925][275]LogTemp: Display: [G3] CHECK PASS frame=230
+[2026.12.31-02.29.30:806][276]LogExit: Exiting.

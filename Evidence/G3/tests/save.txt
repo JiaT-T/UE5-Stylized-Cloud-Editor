@@ -1,0 +1,23 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.28.18:281][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.28.18:281][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.28.18:866][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.28.18:866][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.28.18:866][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.28.19:418][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.28.29:461][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.28.29:770][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.28.32:048][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.28.32:356][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.074ms to complete.
+[2026.12.31-02.28.34:482][ 65]LogTemp: Display: [G3] press Top frame=20
+[2026.12.31-02.28.34:633][ 83]LogTemp: Display: [G3] press Band frame=38
+[2026.12.31-02.28.35:327][146]LogTemp: Display: [G3] press Loop frame=101
+[2026.12.31-02.28.35:457][160]LogTemp: Display: [G3] press Width frame=115
+[2026.12.31-02.28.35:612][174]LogTemp: Display: [G3] press Gain frame=129
+[2026.12.31-02.28.35:767][187]LogTemp: Display: [G3] press Edge frame=142
+[2026.12.31-02.28.35:903][200]LogTemp: Display: [G3] press Seed frame=155
+[2026.12.31-02.28.36:445][238]LogTemp: Display: [G3] capture BeforeSave 1920x1080
+[2026.12.31-02.28.36:446][238]LogTemp: Display: [G3] saved-state source=108f16ab mask=1fc5db9f map=/Game/Developers/G3_20261231_102815_e818de93_save
+[2026.12.31-02.28.36:643][238]LogTemp: Display: [G3] CHECK PASS frame=193
+[2026.12.31-02.28.39:841][239]LogExit: Exiting.

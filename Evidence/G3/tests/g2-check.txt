@@ -1,0 +1,80 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.33.04:505][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.33.04:505][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.33.05:122][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.33.05:122][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.33.05:123][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.33.05:697][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.33.16:334][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.33.16:628][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.33.19:391][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.33.19:821][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2026.12.31-02.33.22:716][ 90]LogTemp: Display: [G2] 4000m 2 vs 81 points: maxDelta=0 holes=0 ray=-320.000,1100.000
+[2026.12.31-02.33.22:724][ 90]LogTemp: Display: [G2] menu=1 width=8000m plane=2196m mask=1024
+[2026.12.31-02.33.22:766][ 95]LogTemp: Display: [G2] edit step=00 source=a988dff7 mask=a738ea1c groups=0 selection=0 history=0/0
+[2026.12.31-02.33.22:823][ 98]LogTemp: Display: [G2] edit step=01 source=50d5f2ff mask=4d769aea groups=1 selection=1 history=1/0
+[2026.12.31-02.33.22:893][101]LogTemp: Display: [G2] edit step=02 source=089c00ba mask=3108cce8 groups=2 selection=2 history=2/0
+[2026.12.31-02.33.23:012][104]LogTemp: Display: [G2] edit step=03 source=8a35f2df mask=2431abb0 groups=2 selection=2 history=3/0
+[2026.12.31-02.33.23:090][107]LogTemp: Display: [G2] edit step=04 source=e6e0066a mask=3f081b66 groups=2 selection=2 history=4/0
+[2026.12.31-02.33.23:160][110]LogTemp: Display: [G2] edit step=05 source=0f8923db mask=81787de4 groups=2 selection=2 history=5/0
+[2026.12.31-02.33.23:204][113]LogTemp: Display: [G2] edit step=06 source=e987cc22 mask=4d769aea groups=2 selection=2 history=6/0
+[2026.12.31-02.33.23:255][116]LogTemp: Display: [G2] edit step=07 source=0f8923db mask=81787de4 groups=2 selection=2 history=7/0
+[2026.12.31-02.33.23:325][119]LogTemp: Display: [G2] edit step=08 source=3647c575 mask=e99180ef groups=2 selection=2 history=8/0
+[2026.12.31-02.33.23:400][122]LogTemp: Display: [G2] edit step=09 source=7c83e9c5 mask=89fdb60e groups=2 selection=2 history=9/0
+[2026.12.31-02.33.23:445][125]LogTemp: Display: [G2] edit step=10 source=27626a78 mask=4d769aea groups=1 selection=0 history=10/0
+[2026.12.31-02.33.23:445][126]LogTemp: Display: [G2] T06 separate, partial erase, transform, toggle, overlap and delete: A mask=4d769aea restored=4d769aea
+[2026.12.31-02.33.23:470][128]LogEditorTransaction: Undo 删除元素
+[2026.12.31-02.33.23:541][128]LogTemp: Display: [G2] undo step=09 source=7c83e9c5 mask=89fdb60e groups=2 selection=2 history=10/1
+[2026.12.31-02.33.23:580][131]LogEditorTransaction: Undo 移动元素
+[2026.12.31-02.33.23:646][131]LogTemp: Display: [G2] undo step=08 source=3647c575 mask=e99180ef groups=2 selection=2 history=10/2
+[2026.12.31-02.33.23:687][134]LogEditorTransaction: Undo 绘制笔划
+[2026.12.31-02.33.23:754][134]LogTemp: Display: [G2] undo step=07 source=0f8923db mask=81787de4 groups=2 selection=2 history=10/3
+[2026.12.31-02.33.23:792][137]LogEditorTransaction: Undo 切换元素可见性
+[2026.12.31-02.33.23:835][137]LogTemp: Display: [G2] undo step=06 source=e987cc22 mask=4d769aea groups=2 selection=2 history=10/4
+[2026.12.31-02.33.23:871][140]LogEditorTransaction: Undo 切换元素可见性
+[2026.12.31-02.33.23:932][140]LogTemp: Display: [G2] undo step=05 source=0f8923db mask=81787de4 groups=2 selection=2 history=10/5
+[2026.12.31-02.33.23:964][143]LogEditorTransaction: Undo 缩放元素
+[2026.12.31-02.33.24:024][143]LogTemp: Display: [G2] undo step=04 source=e6e0066a mask=3f081b66 groups=2 selection=2 history=10/6
+[2026.12.31-02.33.24:051][146]LogEditorTransaction: Undo 移动元素
+[2026.12.31-02.33.24:115][146]LogTemp: Display: [G2] undo step=03 source=8a35f2df mask=2431abb0 groups=2 selection=2 history=10/7
+[2026.12.31-02.33.24:144][149]LogEditorTransaction: Undo 擦除笔划
+[2026.12.31-02.33.24:200][149]LogTemp: Display: [G2] undo step=02 source=089c00ba mask=3108cce8 groups=2 selection=2 history=10/8
+[2026.12.31-02.33.24:228][152]LogEditorTransaction: Undo 绘制笔划
+[2026.12.31-02.33.24:269][152]LogTemp: Display: [G2] undo step=01 source=50d5f2ff mask=4d769aea groups=1 selection=0 history=10/9
+[2026.12.31-02.33.24:299][155]LogEditorTransaction: Undo 绘制笔划
+[2026.12.31-02.33.24:327][155]LogTemp: Display: [G2] undo step=00 source=a988dff7 mask=a738ea1c groups=0 selection=0 history=10/10
+[2026.12.31-02.33.24:328][155]LogTemp: Display: [G2] undo stops on prior unrelated context G2Other
+[2026.12.31-02.33.24:359][158]LogEditorTransaction: Redo 绘制笔划
+[2026.12.31-02.33.24:394][158]LogTemp: Display: [G2] redo step=01 source=50d5f2ff mask=4d769aea groups=1 selection=1 history=10/9
+[2026.12.31-02.33.24:426][161]LogEditorTransaction: Redo 绘制笔划
+[2026.12.31-02.33.24:468][161]LogTemp: Display: [G2] redo step=02 source=089c00ba mask=3108cce8 groups=2 selection=2 history=10/8
+[2026.12.31-02.33.24:499][164]LogEditorTransaction: Redo 擦除笔划
+[2026.12.31-02.33.24:537][164]LogTemp: Display: [G2] redo step=03 source=8a35f2df mask=2431abb0 groups=2 selection=2 history=10/7
+[2026.12.31-02.33.24:565][167]LogEditorTransaction: Redo 移动元素
+[2026.12.31-02.33.24:603][167]LogTemp: Display: [G2] redo step=04 source=e6e0066a mask=3f081b66 groups=2 selection=2 history=10/6
+[2026.12.31-02.33.24:632][170]LogEditorTransaction: Redo 缩放元素
+[2026.12.31-02.33.24:680][170]LogTemp: Display: [G2] redo step=05 source=0f8923db mask=81787de4 groups=2 selection=2 history=10/5
+[2026.12.31-02.33.24:711][173]LogEditorTransaction: Redo 切换元素可见性
+[2026.12.31-02.33.24:737][173]LogTemp: Display: [G2] redo step=06 source=e987cc22 mask=4d769aea groups=2 selection=2 history=10/4
+[2026.12.31-02.33.24:764][176]LogEditorTransaction: Redo 切换元素可见性
+[2026.12.31-02.33.24:806][176]LogTemp: Display: [G2] redo step=07 source=0f8923db mask=81787de4 groups=2 selection=2 history=10/3
+[2026.12.31-02.33.24:833][179]LogEditorTransaction: Redo 绘制笔划
+[2026.12.31-02.33.24:879][179]LogTemp: Display: [G2] redo step=08 source=3647c575 mask=e99180ef groups=2 selection=2 history=10/2
+[2026.12.31-02.33.24:906][182]LogEditorTransaction: Redo 移动元素
+[2026.12.31-02.33.24:948][182]LogTemp: Display: [G2] redo step=09 source=7c83e9c5 mask=89fdb60e groups=2 selection=2 history=10/1
+[2026.12.31-02.33.24:977][185]LogEditorTransaction: Redo 删除元素
+[2026.12.31-02.33.25:006][185]LogTemp: Display: [G2] redo step=10 source=27626a78 mask=4d769aea groups=1 selection=0 history=10/0
+[2026.12.31-02.33.25:149][199]LogTemp: Display: [G2] Esc step=10 source=27626a78 mask=4d769aea groups=1 selection=0 history=10/0
+[2026.12.31-02.33.25:196][203]LogTemp: Display: [G2] last delete mask=a738ea1c visible=0
+[2026.12.31-02.33.25:495][225]LogTemp: Display: [G2] capture Deleted 1920x1080
+[2026.12.31-02.33.25:495][225]LogTemp: Display: [G2] T07 10 edits, 10 undo, 10 redo, Esc; original history preserved=1
+[2026.12.31-02.33.25:510][227]LogEditorTransaction: Undo 删除元素
+[2026.12.31-02.33.25:580][232]LogEditorTransaction: Redo 删除元素
+[2026.12.31-02.33.25:619][235]LogTemp: Display: [G2] Ctrl Z/Y, orbit yaw=27.60 camera displacement=362917cm
+[2026.12.31-02.33.25:724][247]LogTemp: Display: [G2] 4000m 2 vs 81 points: maxDelta=0 holes=0 ray=-320.000,1100.000
+[2026.12.31-02.33.25:729][247]LogTemp: Display: [G2] press Layer frame=202
+[2026.12.31-02.33.26:086][267]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.105ms to complete.
+[2026.12.31-02.33.26:091][267]LogTemp: Display: [G2] switched to A0 attached=0
+[2026.12.31-02.33.26:091][267]LogTemp: Display: [G2] CHECK PASS frame=222
+[2026.12.31-02.33.29:052][268]LogExit: Exiting.

@@ -1,0 +1,52 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.31.49:510][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.31.49:510][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.31.50:141][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.31.50:141][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.31.50:142][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.31.50:739][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.32.02:428][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.32.02:756][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.32.05:268][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.32.05:680][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.07ms to complete.
+[2026.12.31-02.32.08:850][110]LogTemp: Display: [G3] Blank n=10 mask=a738ea1c source=a988dff7 base=1.380 height=1.650 pitch=-48.00 yaw=0.00 eye_cm=X=-717308.010 Y=0.000 Z=992401.252
+[2026.12.31-02.32.09:119][120]LogTemp: Display: [G3] press Top frame=75
+[2026.12.31-02.32.09:650][139]LogTemp: Display: [G3] press Band frame=94
+[2026.12.31-02.32.14:485][305]LogTemp: Display: [G3] Arc n=205 mask=53960066 source=6949cd13 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.32.16:972][379]LogTemp: Display: [G3] Moved n=279 mask=d2a6ed17 source=ae7ebb95 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.32.17:136][385]LogTemp: Display: [G3] press Width frame=340
+[2026.12.31-02.32.19:063][435]LogTemp: Display: [G3] press Gain frame=390
+[2026.12.31-02.32.20:516][473]LogTemp: Display: [G3] Wide n=373 mask=353c95f3 source=094aacf5 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.32.20:852][485]LogTemp: Display: [G3] press Loop frame=440
+[2026.12.31-02.32.21:710][514]LogTemp: Display: [G3] Loop n=414 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.32.21:960][523]LogTemp: Display: [G3] press Ground frame=478
+[2026.12.31-02.32.23:426][575]LogTemp: Display: [G3] Ground n=475 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=13.17 yaw=0.00 eye_cm=X=-824000.000 Y=0.000 Z=3000.000
+[2026.12.31-02.32.24:200][600]LogTemp: Display: [G3] press Rear frame=555
+[2026.12.31-02.32.25:776][650]LogTemp: Display: [G3] Rear n=550 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-13.00 yaw=152.00 eye_cm=X=736431.954 Y=-391567.816 Z=388308.101
+[2026.12.31-02.32.26:657][680]LogTemp: Display: [G3] press High frame=635
+[2026.12.31-02.32.28:276][735]LogTemp: Display: [G3] High n=635 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-65.00 yaw=-23.00 eye_cm=X=-392134.338 Y=166451.151 Z=1109308.248
+[2026.12.31-02.32.28:690][750]LogTemp: Display: [G3] orbit n=650 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-65.00 yaw=-23.00 eye_cm=X=-392134.338 Y=166451.151 Z=1109308.248
+[2026.12.31-02.32.30:309][800]LogTemp: Display: [G3] orbit n=700 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-40.73 yaw=37.20 eye_cm=X=-608458.890 Y=-461856.616 Z=853420.316
+[2026.12.31-02.32.31:957][850]LogTemp: Display: [G3] orbit n=750 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-23.00 yaw=97.40 eye_cm=X=119526.996 Y=-920138.901 Z=589604.920
+[2026.12.31-02.32.33:559][900]LogTemp: Display: [G3] orbit n=800 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-16.60 yaw=157.60 eye_cm=X=893111.273 Y=-368077.229 Z=483735.079
+[2026.12.31-02.32.33:559][900]LogTemp: Display: [G3] Opposite n=800 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-16.60 yaw=157.60 eye_cm=X=893111.273 Y=-368077.229 Z=483735.079
+[2026.12.31-02.32.35:181][950]LogTemp: Display: [G3] orbit n=850 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-23.25 yaw=-142.20 eye_cm=X=731741.946 Y=567651.897 Z=593731.215
+[2026.12.31-02.32.36:799][  0]LogTemp: Display: [G3] orbit n=900 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-41.17 yaw=-82.00 eye_cm=X=-105649.240 Y=751414.891 Z=859284.399
+[2026.12.31-02.32.38:405][ 50]LogTemp: Display: [G3] orbit n=950 mask=eab1abf4 source=88c08248 base=1.380 height=1.650 pitch=-65.00 yaw=-23.00 eye_cm=X=-392134.349 Y=166451.126 Z=1109308.248
+[2026.12.31-02.32.39:300][ 78]LogTemp: Display: [G3] press Top frame=1033
+[2026.12.31-02.32.39:955][ 99]LogTemp: Display: [G3] press New frame=1054
+[2026.12.31-02.32.40:473][116]LogTemp: Display: [G3] press Radius frame=1071
+[2026.12.31-02.32.43:523][194]LogTemp: Display: [G3] intersection pixels=28053 isolated brush=27989027
+[2026.12.31-02.32.43:523][194]LogTemp: Display: [G3] Paint n=1094 mask=daf7b1ae source=b582f7a3 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.32.43:762][202]LogTemp: Display: [G3] press Group1 frame=1157
+[2026.12.31-02.32.44:519][228]LogTemp: Display: [G3] press Delete frame=1183
+[2026.12.31-02.32.45:493][260]LogTemp: Display: [G3] Delete n=1160 mask=27989027 source=3c43d442 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.32.45:947][276]LogTemp: Display: [G3] press Undo frame=1231
+[2026.12.31-02.32.46:120][282]LogEditorTransaction: Undo 删除元素
+[2026.12.31-02.32.46:875][304]LogTemp: Display: [G3] Restored n=1204 mask=daf7b1ae source=b582f7a3 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.32.47:178][314]LogTemp: Display: [G3] press High frame=1269
+[2026.12.31-02.32.48:566][359]LogTemp: Display: [G3] Final n=1259 mask=daf7b1ae source=b582f7a3 base=1.380 height=1.650 pitch=-65.00 yaw=-23.00 eye_cm=X=-392134.338 Y=166451.151 Z=1109308.248
+[2026.12.31-02.32.48:940][371]LogTemp: Display: [G3] movie frames=1272
+[2026.12.31-02.32.48:940][371]LogTemp: Display: [G3] CHECK PASS frame=1326
+[2026.12.31-02.32.51:828][372]LogExit: Exiting.

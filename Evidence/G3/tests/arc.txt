@@ -1,0 +1,21 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.29.59:923][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.29.59:923][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.30.00:521][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.30.00:521][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.30.00:522][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.30.01:105][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.30.12:228][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.30.12:542][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.30.15:123][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.30.15:541][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.077ms to complete.
+[2026.12.31-02.30.18:114][ 60]LogTemp: Display: [G3] press Top frame=15
+[2026.12.31-02.30.18:427][ 97]LogTemp: Display: [G3] map=G3_Arc elements=1 knots=7 loop=0
+[2026.12.31-02.30.18:427][ 97]LogTemp: Display: [G3] example n=52 mask=ec9eb3bc source=feb73380 base=1.380 height=1.650 pitch=-89.99 yaw=0.00 eye_cm=X=-210.836 Y=0.000 Z=1403749.980
+[2026.12.31-02.30.18:568][ 97]LogTemp: Display: [G3] capture Example 1920x1080
+[2026.12.31-02.30.18:824][124]LogEditorTransaction: Undo 移动控制点
+[2026.12.31-02.30.18:951][131]LogTemp: Display: [G3] press Width frame=86
+[2026.12.31-02.30.19:175][152]LogTemp: Display: [G3] first point moved and undone, width drag cancelled
+[2026.12.31-02.30.19:176][152]LogTemp: Display: [G3] CHECK PASS frame=107
+[2026.12.31-02.30.22:054][153]LogExit: Exiting.

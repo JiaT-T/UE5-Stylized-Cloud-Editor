@@ -1,0 +1,34 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.27.22:829][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.27.22:829][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.27.23:427][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.27.23:427][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.27.23:427][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.27.23:970][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.27.34:142][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.27.34:461][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.27.36:825][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.27.37:159][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.068ms to complete.
+[2026.12.31-02.27.39:463][ 61]LogTemp: Display: [G3] Line groups=1 mask=63095b05 segments=23
+[2026.12.31-02.27.39:963][ 93]LogTemp: Display: [G3] capture Line 1920x1080
+[2026.12.31-02.27.40:053][ 97]LogTemp: Display: [G3] Arc groups=1 mask=35ad52f7 segments=81
+[2026.12.31-02.27.40:416][126]LogTemp: Display: [G3] capture Arc 1920x1080
+[2026.12.31-02.27.40:470][130]LogTemp: Display: [G3] Ring groups=1 mask=58f223a1 segments=123
+[2026.12.31-02.27.40:810][156]LogTemp: Display: [G3] capture Ring 1920x1080
+[2026.12.31-02.27.40:861][159]LogTemp: Display: [G3] seam rotation equality=1
+[2026.12.31-02.27.40:881][159]LogTemp: Display: [G3] Wider groups=1 mask=eecd284e segments=149
+[2026.12.31-02.27.40:901][159]LogTemp: Display: [G3] Dim groups=1 mask=707b2af7 segments=149
+[2026.12.31-02.27.40:923][159]LogTemp: Display: [G3] Hard groups=1 mask=3497298f segments=149
+[2026.12.31-02.27.40:946][159]LogTemp: Display: [G3] Detail groups=1 mask=80d1a969 segments=149
+[2026.12.31-02.27.41:106][170]LogTemp: Display: [G3] Cross groups=2 mask=409454dd segments=62
+[2026.12.31-02.27.41:135][170]LogTemp: Display: [G3] cross exact max and swap=1
+[2026.12.31-02.27.41:560][205]LogTemp: Display: [G3] capture Cross 1920x1080
+[2026.12.31-02.27.41:646][208]LogTemp: Display: [G3] Self groups=1 mask=fe55e5ea segments=288
+[2026.12.31-02.27.42:004][237]LogTemp: Display: [G3] capture Self 1920x1080
+[2026.12.31-02.27.42:122][240]LogTemp: Display: [G3] Edge groups=1 mask=e785ae99 segments=136
+[2026.12.31-02.27.42:469][267]LogTemp: Display: [G3] capture Edge 1920x1080
+[2026.12.31-02.27.42:540][271]LogTemp: Display: [G3] Coincident groups=1 mask=25f1b0dd segments=12
+[2026.12.31-02.27.42:556][271]LogTemp: Display: [G3] insertion, deletion, short spans, edge and coincident knots tested
+[2026.12.31-02.27.42:556][271]LogTemp: Display: [G3] CHECK PASS frame=226
+[2026.12.31-02.27.45:361][272]LogExit: Exiting.

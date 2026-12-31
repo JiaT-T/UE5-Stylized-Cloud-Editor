@@ -1,0 +1,80 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.27.50:767][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.27.50:767][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.27.51:349][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.27.51:349][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.27.51:349][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.27.51:889][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.28.02:204][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.28.02:510][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.28.04:895][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.28.05:229][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2026.12.31-02.28.07:447][ 65]LogTemp: Display: [G3] edit step=00 source=a988dff7 mask=a738ea1c elements=0 depth=0
+[2026.12.31-02.28.07:812][ 98]LogTemp: Display: [G3] edit step=01 source=db6099c7 mask=695db0d6 elements=1 depth=1
+[2026.12.31-02.28.07:931][110]LogTemp: Display: [G3] edit step=02 source=6a486d79 mask=581fb332 elements=2 depth=2
+[2026.12.31-02.28.08:048][122]LogTemp: Display: [G3] edit step=03 source=5b806a7b mask=cb762fd8 elements=2 depth=3
+[2026.12.31-02.28.08:172][134]LogTemp: Display: [G3] edit step=04 source=42ddea8c mask=8ae98f8d elements=2 depth=4
+[2026.12.31-02.28.08:320][138]LogTemp: Display: [G3] capture Overlap 1920x1080
+[2026.12.31-02.28.08:444][151]LogTemp: Display: [G3] Esc step=04 source=42ddea8c mask=8ae98f8d elements=2 depth=4
+[2026.12.31-02.28.08:673][173]LogTemp: Display: [G3] edit step=05 source=f2b2fdd7 mask=a4d8a45f elements=2 depth=5
+[2026.12.31-02.28.08:730][180]LogTemp: Display: [G3] press Width frame=135
+[2026.12.31-02.28.08:904][196]LogTemp: Display: [G3] edit step=06 source=57b47d56 mask=2931e281 elements=2 depth=6
+[2026.12.31-02.28.08:934][200]LogTemp: Display: [G3] press Up frame=155
+[2026.12.31-02.28.09:028][209]LogTemp: Display: [G3] edit step=07 source=c7645cbb mask=2931e281 elements=2 depth=7
+[2026.12.31-02.28.09:068][214]LogTemp: Display: [G3] press Toggle frame=169
+[2026.12.31-02.28.09:156][223]LogTemp: Display: [G3] edit step=08 source=1ae99d5d mask=695db0d6 elements=2 depth=8
+[2026.12.31-02.28.09:199][228]LogTemp: Display: [G3] press Toggle frame=183
+[2026.12.31-02.28.09:296][237]LogTemp: Display: [G3] edit step=09 source=c7645cbb mask=2931e281 elements=2 depth=9
+[2026.12.31-02.28.09:327][241]LogTemp: Display: [G3] press Move frame=196
+[2026.12.31-02.28.09:622][272]LogTemp: Display: [G3] edit step=10 source=f44ea608 mask=fa5ba95e elements=2 depth=10
+[2026.12.31-02.28.09:662][277]LogTemp: Display: [G3] press Delete frame=232
+[2026.12.31-02.28.09:913][306]LogTemp: Display: [G3] edit step=11 source=0f036f02 mask=695db0d6 elements=1 depth=11
+[2026.12.31-02.28.10:024][306]LogTemp: Display: [G3] capture BrushRestored 1920x1080
+[2026.12.31-02.28.10:071][312]LogEditorTransaction: Undo 删除元素
+[2026.12.31-02.28.10:116][312]LogTemp: Display: [G3] undo step=10 source=f44ea608 mask=fa5ba95e elements=2 depth=10
+[2026.12.31-02.28.10:148][315]LogEditorTransaction: Undo 移动元素
+[2026.12.31-02.28.10:194][315]LogTemp: Display: [G3] undo step=09 source=c7645cbb mask=2931e281 elements=2 depth=9
+[2026.12.31-02.28.10:224][318]LogEditorTransaction: Undo 切换元素可见性
+[2026.12.31-02.28.10:256][318]LogTemp: Display: [G3] undo step=08 source=1ae99d5d mask=695db0d6 elements=2 depth=8
+[2026.12.31-02.28.10:288][321]LogEditorTransaction: Undo 切换元素可见性
+[2026.12.31-02.28.10:336][321]LogTemp: Display: [G3] undo step=07 source=c7645cbb mask=2931e281 elements=2 depth=7
+[2026.12.31-02.28.10:365][324]LogEditorTransaction: Undo 调整元素顺序
+[2026.12.31-02.28.10:411][324]LogTemp: Display: [G3] undo step=06 source=57b47d56 mask=2931e281 elements=2 depth=6
+[2026.12.31-02.28.10:440][327]LogEditorTransaction: Undo 调整云带参数
+[2026.12.31-02.28.10:483][327]LogTemp: Display: [G3] undo step=05 source=f2b2fdd7 mask=a4d8a45f elements=2 depth=5
+[2026.12.31-02.28.10:512][330]LogEditorTransaction: Undo 移动控制点
+[2026.12.31-02.28.10:554][330]LogTemp: Display: [G3] undo step=04 source=42ddea8c mask=8ae98f8d elements=2 depth=4
+[2026.12.31-02.28.10:580][333]LogEditorTransaction: Undo 放置控制点
+[2026.12.31-02.28.10:620][333]LogTemp: Display: [G3] undo step=03 source=5b806a7b mask=cb762fd8 elements=2 depth=3
+[2026.12.31-02.28.10:645][336]LogEditorTransaction: Undo 放置控制点
+[2026.12.31-02.28.10:683][336]LogTemp: Display: [G3] undo step=02 source=6a486d79 mask=581fb332 elements=2 depth=2
+[2026.12.31-02.28.10:707][339]LogEditorTransaction: Undo 放置控制点
+[2026.12.31-02.28.10:739][339]LogTemp: Display: [G3] undo step=01 source=db6099c7 mask=695db0d6 elements=1 depth=1
+[2026.12.31-02.28.10:762][342]LogEditorTransaction: Undo 绘制笔划
+[2026.12.31-02.28.10:777][342]LogTemp: Display: [G3] undo step=00 source=a988dff7 mask=a738ea1c elements=0 depth=0
+[2026.12.31-02.28.10:803][345]LogEditorTransaction: Redo 绘制笔划
+[2026.12.31-02.28.10:832][345]LogTemp: Display: [G3] redo step=01 source=db6099c7 mask=695db0d6 elements=1 depth=1
+[2026.12.31-02.28.10:859][348]LogEditorTransaction: Redo 放置控制点
+[2026.12.31-02.28.10:891][348]LogTemp: Display: [G3] redo step=02 source=6a486d79 mask=581fb332 elements=2 depth=2
+[2026.12.31-02.28.10:914][351]LogEditorTransaction: Redo 放置控制点
+[2026.12.31-02.28.10:952][351]LogTemp: Display: [G3] redo step=03 source=5b806a7b mask=cb762fd8 elements=2 depth=3
+[2026.12.31-02.28.10:976][354]LogEditorTransaction: Redo 放置控制点
+[2026.12.31-02.28.11:012][354]LogTemp: Display: [G3] redo step=04 source=42ddea8c mask=8ae98f8d elements=2 depth=4
+[2026.12.31-02.28.11:035][357]LogEditorTransaction: Redo 移动控制点
+[2026.12.31-02.28.11:067][357]LogTemp: Display: [G3] redo step=05 source=f2b2fdd7 mask=a4d8a45f elements=2 depth=5
+[2026.12.31-02.28.11:095][360]LogEditorTransaction: Redo 调整云带参数
+[2026.12.31-02.28.11:134][360]LogTemp: Display: [G3] redo step=06 source=57b47d56 mask=2931e281 elements=2 depth=6
+[2026.12.31-02.28.11:158][363]LogEditorTransaction: Redo 调整元素顺序
+[2026.12.31-02.28.11:196][363]LogTemp: Display: [G3] redo step=07 source=c7645cbb mask=2931e281 elements=2 depth=7
+[2026.12.31-02.28.11:219][366]LogEditorTransaction: Redo 切换元素可见性
+[2026.12.31-02.28.11:244][366]LogTemp: Display: [G3] redo step=08 source=1ae99d5d mask=695db0d6 elements=2 depth=8
+[2026.12.31-02.28.11:267][369]LogEditorTransaction: Redo 切换元素可见性
+[2026.12.31-02.28.11:304][369]LogTemp: Display: [G3] redo step=09 source=c7645cbb mask=2931e281 elements=2 depth=9
+[2026.12.31-02.28.11:328][372]LogEditorTransaction: Redo 移动元素
+[2026.12.31-02.28.11:364][372]LogTemp: Display: [G3] redo step=10 source=f44ea608 mask=fa5ba95e elements=2 depth=10
+[2026.12.31-02.28.11:391][375]LogEditorTransaction: Redo 删除元素
+[2026.12.31-02.28.11:417][375]LogTemp: Display: [G3] redo step=11 source=0f036f02 mask=695db0d6 elements=1 depth=11
+[2026.12.31-02.28.11:778][405]LogTemp: Display: [G3] capture AfterRedo 1920x1080
+[2026.12.31-02.28.11:779][405]LogTemp: Display: [G3] CHECK PASS frame=360
+[2026.12.31-02.28.14:917][406]LogExit: Exiting.

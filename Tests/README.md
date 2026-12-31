@@ -1,5 +1,30 @@
 # CloudTools 复测入口
 
+## G3 绕山云带
+
+[上机操作](../docs/G3绕山云带.md) · [实录与净景原图](../Evidence/G3/index.html) · [测试矩阵](../Evidence/G3/report.md)。工程根目录可用以下入口。自动复测前先关掉本工程已打开的编辑器，使用 G0 的 UE 查找逻辑，Python 另需 numpy 和 imageio-ffmpeg。录制会在 Saved 下写入约 10.55 GB 原始帧，预留 12 GB 以上。直接在编辑器使用画布不需要这些库。
+
+```powershell
+python Tests/g3.py open
+python Tests/g3.py open --map G3_C
+```
+
+默认图 G3_Ring，也可选 G3_Line、G3_Arc、G3_Cross。全套正式复测按顺序运行下列命令，首条会编译 CloudToolsEditor Win64 Development。所有新记录写入 Saved/G3 或 Saved/G2 带日期与 SHA 的新目录。
+
+```powershell
+python Tests/g3.py all
+python Tests/g2.py check
+python Tests/g2.py ui
+python Tests/g2.py perf
+python Tests/g3.py perf
+```
+
+- `all` 包括 shapes、mixed、restart、views、line、arc、ring、cross、perf、movie。单项替换 all 即可，单项使用现有构建。
+- `shapes` 导出 UI 下 11 套 CSV、G8 和几何检查。可以在不启动 UE 时运行 `python Tests/check_g3.py Evidence/G3/geometry`，读取归档的无损压缩 G8 和控制点，输出 Saved/G3/verification。对比 [IoU](../Evidence/G3/geometry/iou.csv)、[坐标](../Evidence/G3/geometry/points.csv)与[局部变化](../Evidence/G3/geometry/local.json)。
+- `mixed` 逐步核对事务和遮罩。`restart` 另存唯一命名的 Content/Developers/G3_*.umap，退出后另启编辑器重开并改点。保留测试副本，不覆盖示例图。`views` 固定相机依次改变云底、厚度和太阳，不保存。
+- `perf` 不抓图，输出 UI/preview.csv、summary.json。若 p95 超过 100 ms，脚本报错。归档的分段统计按各列独立升序取第 ⌈0.95N⌉ 项。`movie` 逐帧录制后编码，输出 UI/G3_Summit.mp4 和 13 张编码前原图。录像日志中的 n 从 0 开始，按钮事件的 frame 比 n 大 55。
+- 入口和判定见 [g3.py](g3.py)、[几何参考](check_g3.py)、[UE 测试驱动](../Plugins/StylizedCloud/Source/StylizedCloudEditor/Private/CloudRibbonCheck.cpp)。
+
 ## G2 画布
 
 交互方式见[操作说明](../docs/G2积云画布.md)。自动测试从空白 [G2 地图](../Content/Examples/G2.umap)开始。请先关闭本项目的编辑器。使用与 G0 相同的 UE 查找逻辑，另需 Python 的 imageio-ffmpeg。录制需在项目所在盘预留约 8 GB。以下命令在仓库根目录分开执行。

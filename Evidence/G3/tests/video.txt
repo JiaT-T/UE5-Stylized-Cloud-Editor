@@ -1,0 +1,5 @@
+SHA e818de93a3cbcefff22031b9e46d7e328d74eeed
+20261231-103146-e818de93-movie
+Full decode with ffmpeg -xerror PASS
+1920x1080 BGRA 1272 consecutive Slate frames -> H.264 yuv420p, 24 fps, 53.0 s
+No overlays, no audio, no dropped input frames. PNGs from BGRA before encoding.

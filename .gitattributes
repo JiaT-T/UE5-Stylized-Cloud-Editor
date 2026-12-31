@@ -4,6 +4,7 @@
 *.json text eol=lf
 *.log text eol=lf
 *.md text eol=lf
+Evidence/G3/index.html text eol=lf
 # 规范原件必须逐字节保留，禁用 Git 的换行转换。
 docs/开发路线与验收.md -text !eol
 *.umap filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,16 @@
+{
+  "point3_g8": {
+    "Ring": 107,
+    "Wider": 107,
+    "Dim": 67
+  },
+  "point3_area_px": {
+    "Ring": 52529,
+    "Wider": 72072
+  },
+  "point6_patch_changed": 0,
+  "hardness_delta_px": 114293,
+  "seed_delta_px": 339094,
+  "checks": 120,
+  "failed": []
+}

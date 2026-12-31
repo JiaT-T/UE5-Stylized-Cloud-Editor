@@ -1,0 +1,19 @@
+LogInit: Engine Version: 5.9.0-61469031+++UE5+Release-5.9
+LogInit: OS: Windows 11 (25H2) [10.0.26200.10251] (), CPU: Intel(R) Core(TM) Ultra 7 265KF, GPU: NVIDIA GeForce RTX 5060
+[2026.12.31-02.28.43:486][  0]LogRHI: Using Forced RHI: D3D12
+[2026.12.31-02.28.43:486][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.12.31-02.28.44:162][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 5060 (VendorId: 10de, DeviceId: 2d05, SubSysId: 53711462, Revision: 00a1
+[2026.12.31-02.28.44:162][  0]LogD3D12RHI:   Adapter has 7895MB of dedicated video memory, 0MB of dedicated system memory, and 104550MB of shared system memory, 2 output[s], TileBased:false UMA:false CacheCoherentUMA:false GPU Upload Heaps:true
+[2026.12.31-02.28.44:163][  0]LogD3D12RHI:   Driver Version: 596.49 (internal:32.0.15.9649, unified:596.49)
+[2026.12.31-02.28.44:747][  0]LogD3D12RHI: Warning: TSR 16-bit VALU is disabled on NVIDIA due to known compiler bugs in drivers older than 610.00.
+[2026.12.31-02.28.56:038][  0]LogTemp: Display: [G0] Runtime loaded
+[2026.12.31-02.28.56:347][  0]LogTextureGraph: Warning: serialize Var v-1: NOT FOUND for None
+[2026.12.31-02.28.58:608][  0]LogTemp: Display: [G0] Editor loaded. Cloud.G0 registered
+[2026.12.31-02.28.58:931][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2026.12.31-02.29.01:134][ 65]LogTemp: Display: [G3] press Top frame=20
+[2026.12.31-02.29.01:368][ 93]LogTemp: Display: [G3] loaded-state source=108f16ab mask=1fc5db9f width=2037.66 strength=0.5656 hardness=0.2005 seed=371
+[2026.12.31-02.29.01:637][110]LogTemp: Display: [G3] capture Reloaded 1920x1080
+[2026.12.31-02.29.02:286][167]LogTemp: Display: [G3] capture Reedited 1920x1080
+[2026.12.31-02.29.02:287][167]LogTemp: Display: [G3] reedited source=9355c5df mask=2e9db67b
+[2026.12.31-02.29.02:287][167]LogTemp: Display: [G3] CHECK PASS frame=122
+[2026.12.31-02.29.05:395][168]LogExit: Exiting.

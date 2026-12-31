@@ -1,0 +1,11 @@
+[1/9] Link [x64] UnrealEditor-CloudToolsEditor.lib [NoUba]
+[2/9] Compile [x64] Module.StylizedCloudRuntime.cpp [NoUba]
+[3/9] Link [x64] UnrealEditor-StylizedCloudRuntime.lib [NoUba]
+[4/9] Link [x64] UnrealEditor-StylizedCloudRuntime.dll [NoUba]
+[5/9] Link [x64] UnrealEditor-CloudToolsEditor.dll [NoUba]
+[6/9] Compile [x64] Module.StylizedCloudEditor.cpp [NoUba]
+[7/9] Link [x64] UnrealEditor-StylizedCloudEditor.lib [NoUba]
+[8/9] Link [x64] UnrealEditor-StylizedCloudEditor.dll [NoUba]
+[9/9] WriteMetadata CloudToolsEditor.target [NoUba]
+Total time in Unreal Build Accelerator local executor: 7.20 seconds
+Result: Succeeded
