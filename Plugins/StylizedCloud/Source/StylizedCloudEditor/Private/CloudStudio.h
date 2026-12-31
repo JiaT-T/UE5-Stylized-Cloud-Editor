@@ -25,6 +25,10 @@ private:
     TSharedRef<SWidget> Slider(FName Name,FString Label,float& Field,float Low,float High);
     TSharedRef<SWidget> SidePanel();
     TSharedRef<SWidget> Bar();
+    TSharedRef<SWidget> BandPanel();
+    TSharedRef<SWidget> BandSlider(FName Name,FString Title,EBandField Field,float Low,float High);
+    void CleanView();
+    EVisibility ToolsVisible() const;
     TSharedPtr<SVerticalBox> Rows;
     TMap<FName,TWeakPtr<SWidget>> Controls;
     FSlateBrush Mask;

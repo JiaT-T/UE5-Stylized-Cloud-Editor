@@ -148,8 +148,10 @@ void RenderGroup(const FCloudGroup& G, float PixelsPerM, TArray<uint8>& Image, T
 }
 }
 
-bool Raster(const FCloudDrawing& Source, float WidthM, TArray<uint8>& Out)
+bool Raster(const FCloudDrawing& Source, float WidthM, TArray<uint8>& Out, FCloudUpdateTime* Time)
 {
+    const double Start=FPlatformTime::Seconds();
+    if (Time) *Time={};
     Out.Reset();
     Out.AddZeroed(Side*Side);
     TArray<uint8> Image, Ink;
@@ -157,7 +159,13 @@ bool Raster(const FCloudDrawing& Source, float WidthM, TArray<uint8>& Out)
     for (const auto& G : Source.Groups)
     {
         if (!G.bEnabled) continue;
-        RenderGroup(G,Side/WidthM,Image,Ink);
+        if (G.IsRibbon()) RenderRibbon(G,Side/WidthM,Image,Time);
+        else
+        {
+            const double Begin=FPlatformTime::Seconds();
+            RenderGroup(G,Side/WidthM,Image,Ink);
+            if (Time) Time->RasterMs+=(FPlatformTime::Seconds()-Begin)*1000.;
+        }
         for (int32 I=0; I<Side*Side; ++I) Out[I]=FMath::Max(Out[I],Image[I]);
     }
     // Soften the last few texels inside the finite square instead of a hard cut.
@@ -172,6 +180,7 @@ bool Raster(const FCloudDrawing& Source, float WidthM, TArray<uint8>& Out)
         if (Border<Rim) V = uint8(V * FMath::SmoothStep(0.f,float(Rim),float(Border)));
         bCovered |= V>0;
     }
+    if (Time) Time->UnionMs=(FPlatformTime::Seconds()-Start)*1000.-Time->SampleMs-Time->RasterMs;
     return bCovered;
 }
 
@@ -188,7 +197,8 @@ int32 Pick(const FCloudDrawing& Source, float WidthM, FVector2f Point, int32 Pre
     for (const auto& G : Source.Groups)
     {
         if (!G.bEnabled) continue;
-        RenderGroup(G,Units,Image,Ink);
+        if (G.IsRibbon()) RenderRibbon(G,Units,Image,nullptr);
+        else RenderGroup(G,Units,Image,Ink);
         const uint8 V = Image[Y*Side+X];
         if (V && G.Id==Preferred) return G.Id;
         if (V && V>=Value) { Best=G.Id; Value=V; }

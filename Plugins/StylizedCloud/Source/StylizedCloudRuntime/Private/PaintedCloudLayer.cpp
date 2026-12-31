@@ -13,7 +13,8 @@ bool APaintedCloudLayer::Present(const FCloudDrawing& Source, bool bShow)
 {
     constexpr int32 Size = CloudMask::Side;
     TArray<uint8> Mask;
-    bCovered = CloudMask::Raster(Source,WidthM(),Mask);
+    bCovered = CloudMask::Raster(Source,WidthM(),Mask,&Timing);
+    const double Begin=FPlatformTime::Seconds();
     LastDigest = FCrc::MemCrc32(Mask.GetData(),Mask.Num());
     // The same linear channel drives both the material and the diagnostic.
     TArray64<uint8> Pixels;
@@ -42,7 +43,9 @@ bool APaintedCloudLayer::Present(const FCloudDrawing& Source, bool bShow)
             [Upload](uint8*,const FUpdateTextureRegion2D*){});
     }
     ++Revision;
-    return Bind(CanvasTexture,bShow && bCovered);
+    const bool bBound=Bind(CanvasTexture,bShow && bCovered);
+    Timing.UploadMs=(FPlatformTime::Seconds()-Begin)*1000.;
+    return bBound;
 }
 
 #if WITH_EDITOR

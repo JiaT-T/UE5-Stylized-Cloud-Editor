@@ -1,6 +1,7 @@
 #include "CloudViewport.h"
 #include "Editor.h"
 #include "SceneView.h"
+#include "Brushes/SlateRoundedBoxBrush.h"
 #include "Rendering/DrawElements.h"
 
 FCloudViewClient::FCloudViewClient(TSharedRef<SEditorViewport> Widget,TSharedRef<FCloudSession> InSession)
@@ -45,6 +46,14 @@ void FCloudViewClient::Position(int32 Preset)
         if (Preset==1) { Pitch=-48; Distance=W*1.34; }
         if (Preset==2) { Pitch=-89.99; Distance=W*1.51; }
         if (Preset==3) { Pitch=10; Distance=W*.94; }
+        if (Preset==4)
+        {
+            const double Rise=P.Z-3000.;
+            Distance=FMath::Sqrt(Rise*Rise+FMath::Square(W*1.03));
+            Pitch=FMath::RadiansToDegrees(FMath::Atan2(Rise,W*1.03));
+        }
+        if (Preset==5) { Pitch=-13; Yaw=152; Distance=W*1.07; }
+        if (Preset==6) { Pitch=-65; Yaw=-23; Distance=W*1.26; }
     }
     const FRotator R(Pitch,Yaw,0);
     SetViewRotation(R);
@@ -62,7 +71,7 @@ void FCloudViewClient::Refresh()
 
 void FCloudViewClient::Orbit(FVector2D Delta)
 {
-    Pitch=FMath::Clamp(Pitch-Delta.Y*.22,-89.99,14.);
+    Pitch=FMath::Clamp(Pitch-Delta.Y*.22,-89.99,22.);
     Yaw=FMath::UnwindDegrees(Yaw+Delta.X*.23);
     Position();
 }
@@ -148,7 +157,7 @@ void SCloudPad::Preset(int32 Index)
 {
     Session->Cancel();
     bInside=false;
-    Session->bGrid=Index!=3;
+    Session->bGrid=Index==1 || Index==2;
     Camera().Position(Index);
 }
 
@@ -165,8 +174,25 @@ FReply SCloudPad::OnMouseButtonDown(const FGeometry& G,const FPointerEvent& E)
 {
     if (!Session->Ready() || bOrbit || Session->bDragging) return FReply::Handled();
     if (E.GetEffectingButton()==EKeys::RightMouseButton) { bOrbit=true; bInside=false; }
-    else if (E.GetEffectingButton()!=EKeys::LeftMouseButton || !UpdatePoint(G,E) || !Session->Begin(CursorM))
-        return FReply::Handled();
+    else
+    {
+        if (Session->bClean || E.GetEffectingButton()!=EKeys::LeftMouseButton || !UpdatePoint(G,E)) return FReply::Handled();
+        int32 Handle=INDEX_NONE;
+        const auto* Group=Session->Selected();
+        if (Session->Tool==ECloudTool::Ribbon && !Session->bGrid) return FReply::Handled();
+        if (Session->Tool==ECloudTool::Ribbon && Group)
+        {
+            double Best=14.;
+            for (int I=0;I<Group->Ribbon.Points.Num();++I)
+            {
+                FVector2D Pixel;
+                if (!Camera().Project(Group->World(Group->Ribbon.Points[I].Position),G.GetLocalSize(),Pixel)) continue;
+                const double D=(G.AbsoluteToLocal(E.GetScreenSpacePosition())-Pixel).Size();
+                if (D<Best) { Handle=I; Best=D; }
+            }
+        }
+        if (!Session->Begin(CursorM,Handle,E.IsShiftDown())) return FReply::Handled();
+    }
     return FReply::Handled().PreventThrottling().CaptureMouse(SharedThis(this)).SetUserFocus(SharedThis(this));
 }
 
@@ -215,7 +241,7 @@ int32 SCloudPad::OnPaint(const FPaintArgs& Args,const FGeometry& G,const FSlateR
     FSlateWindowElementList& Out,int32 Base,const FWidgetStyle& Style,bool bEnabled) const
 {
     int32 L=SCompoundWidget::OnPaint(Args,G,Clip,Out,Base,Style,bEnabled)+1;
-    if (!Session->Ready()) return L;
+    if (!Session->Ready() || Session->bClean) return L;
     const FVector2D Size=G.GetLocalSize();
     auto Line=[&](FVector2f A,FVector2f B,FLinearColor Color,float Thickness)
     {
@@ -239,15 +265,44 @@ int32 SCloudPad::OnPaint(const FPaintArgs& Args,const FGeometry& G,const FSlateR
         for (auto& Group:Session->Current().Groups)
         {
             if (Group.Id!=Session->Selection || !Group.bEnabled) continue;
+            if (Group.IsRibbon())
+            {
+                TArray<FCloudKnot> Curve;
+                CloudMask::Sample(Group,Session->Layer->WidthM(),Curve);
+                for (int I=1;I<Curve.Num();I++)
+                {
+                    Line(Curve[I-1].Position,Curve[I].Position,FLinearColor(.008f,.025f,.04f),5.f);
+                    Line(Curve[I-1].Position,Curve[I].Position,FLinearColor(.19f,.96f,.86f),2.f);
+                }
+                for (int I=0;I<Group.Ribbon.Points.Num();++I)
+                {
+                    FVector2D P;
+                    if (!Camera().Project(Group.World(Group.Ribbon.Points[I].Position),Size,P)) continue;
+                    const bool Active=I==Session->Knot;
+                    static const FSlateRoundedBoxBrush Dot(FLinearColor::White,16.f);
+                    auto Circle=[&](float Radius,FLinearColor Color,int32 Depth)
+                    {
+                        const FVector2f D(Radius,Radius);
+                        FSlateDrawElement::MakeBox(Out,Depth,
+                            G.ToPaintGeometry(D*2.f,FSlateLayoutTransform(FVector2f(P)-D)),
+                            &Dot,ESlateDrawEffect::None,Color);
+                    };
+                    Circle(Active?12.f:9.f,FLinearColor(.005f,.023f,.043f),L+1);
+                    Circle(Active?9.f:6.f,Active ? FLinearColor(1.f,.54f,.03f) :
+                        FLinearColor(.52f,1.f,.94f),L+2);
+                }
+                L+=2;
+                continue;
+            }
             const FLinearColor Gold(1,.58f,.07f);
             Line(Group.Centre-FVector2f(85,0),Group.Centre+FVector2f(85,0),Gold,2.f);
             Line(Group.Centre-FVector2f(0,85),Group.Centre+FVector2f(0,85),Gold,2.f);
         }
     }
-    if (bInside && !bOrbit)
+    if (bInside && !bOrbit && (Session->bGrid || Session->bDragging))
     {
         const auto Tool=Session->Tool;
-        const float R=(Tool==ECloudTool::Move || Tool==ECloudTool::Scale) ? 100.f : Session->Radius;
+        const float R=Tool==ECloudTool::Ribbon ? 60.f : (Tool==ECloudTool::Move || Tool==ECloudTool::Scale) ? 100.f : Session->Radius;
         const FLinearColor Ink=Tool==ECloudTool::Erase ? FLinearColor(1,.18f,.08f) : FLinearColor(.015f,1,.73f);
         auto At=[&](int32 I){return CursorM+R*FVector2f(FMath::Cos(I*PI/32.f),FMath::Sin(I*PI/32.f));};
         for (int32 I=0;I<64;++I) Line(At(I),At(I+1),Ink,2.f);

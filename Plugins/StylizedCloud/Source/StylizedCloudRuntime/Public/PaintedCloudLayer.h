@@ -19,6 +19,34 @@ struct STYLIZEDCLOUDRUNTIME_API FCloudStroke
     UPROPERTY() int32 Seed = 0;
 };
 
+
+USTRUCT()
+struct STYLIZEDCLOUDRUNTIME_API FCloudKnot
+{
+    GENERATED_BODY()
+
+    UPROPERTY() FVector2f Position = FVector2f::ZeroVector;
+    UPROPERTY() float Radius = 720.f;
+    UPROPERTY() float Strength = .88f;
+};
+
+USTRUCT()
+struct STYLIZEDCLOUDRUNTIME_API FCloudRibbon
+{
+    GENERATED_BODY()
+
+    UPROPERTY() TArray<FCloudKnot> Points;
+    UPROPERTY() bool bClosed = false;
+    UPROPERTY() float Hardness = .4f;
+    UPROPERTY() int32 Seed = 17;
+};
+
+struct FCloudUpdateTime
+{
+    double SampleMs=0, RasterMs=0, UnionMs=0, UploadMs=0;
+    int32 Segments=0;
+};
+
 USTRUCT()
 struct STYLIZEDCLOUDRUNTIME_API FCloudGroup
 {
@@ -30,6 +58,10 @@ struct STYLIZEDCLOUDRUNTIME_API FCloudGroup
     UPROPERTY() float Scale = 1;
     UPROPERTY() TArray<FCloudStroke> Strokes;
 
+    // Non-empty control points designate a ribbon. Old brush groups default to none.
+    UPROPERTY() FCloudRibbon Ribbon;
+    bool IsRibbon() const { return !Ribbon.Points.IsEmpty(); }
+    FVector2f World(FVector2f Point) const { return Centre + Scale * Point; }
     FVector2f Local(FVector2f Point) const { return (Point - Centre) / Scale; }
 };
 
@@ -50,7 +82,9 @@ struct STYLIZEDCLOUDRUNTIME_API FCloudDrawing
 namespace CloudMask
 {
     constexpr int32 Side = 1024;
-    STYLIZEDCLOUDRUNTIME_API bool Raster(const FCloudDrawing& Source, float WidthM, TArray<uint8>& Out);
+    STYLIZEDCLOUDRUNTIME_API bool Raster(const FCloudDrawing& Source, float WidthM, TArray<uint8>& Out, FCloudUpdateTime* Time=nullptr);
+    STYLIZEDCLOUDRUNTIME_API void Sample(const FCloudGroup& Group, float WidthM, TArray<FCloudKnot>& Out);
+    void RenderRibbon(const FCloudGroup& Group, float PixelsPerM, TArray<uint8>& Image, FCloudUpdateTime* Time);
     STYLIZEDCLOUDRUNTIME_API int32 Pick(const FCloudDrawing& Source, float WidthM, FVector2f Point, int32 Preferred=0);
 }
 
@@ -66,6 +100,7 @@ public:
     UTexture2D* GetCanvas() const { return CanvasTexture; }
     uint64 PreviewRevision() const { return Revision; }
     uint32 MaskDigest() const { return LastDigest; }
+    const FCloudUpdateTime& UpdateTime() const { return Timing; }
     bool HasCoverage() const { return bCovered; }
     bool Present(const FCloudDrawing& Source, bool bShow);
     virtual bool Apply() override;
@@ -77,6 +112,7 @@ private:
     UPROPERTY(Transient, DuplicateTransient, NonTransactional)
     TObjectPtr<UTexture2D> CanvasTexture;
     uint32 LastDigest = 0;
+    FCloudUpdateTime Timing;
     uint64 Revision = 0;
     bool bCovered = false;
 };

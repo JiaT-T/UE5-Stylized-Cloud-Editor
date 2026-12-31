@@ -1,7 +1,9 @@
 #pragma once
 #include "PaintedCloudLayer.h"
 
-enum class ECloudTool : uint8 { Draw, Erase, Move, Scale };
+enum class ECloudTool : uint8 { Draw, Erase, Move, Scale, Ribbon };
+
+enum class EBandField : uint8 { Width, Strength, Edge, Seed };
 
 class FCloudSession
 {
@@ -19,7 +21,18 @@ public:
     void Attach(APaintedCloudLayer* Actor);
     void Detach();
     void StartGroup();
-    bool Begin(FVector2f Point);
+    void StartRibbon();
+    void CloseLoop();
+    void RemoveKnot();
+    void Reorder(int Step);
+    float BandValue(EBandField Field) const;
+    void BeginParameter();
+    void SetParameter(EBandField Field,float Value);
+    bool bParameter=false, bClean=false;
+    void Select(int32 Id);
+    const FCloudGroup* Selected() const;
+    int32 Knot=INDEX_NONE;
+    bool Begin(FVector2f Point,int32 Handle=INDEX_NONE,bool Insert=false);
     void Drag(FVector2f Point);
     void Lift() { bLifted=true; }
     void Tick();
@@ -38,7 +51,9 @@ private:
     void Request(double Input);
     void Flush();
     FCloudDrawing Draft;
-    int32 PreviousSelection = 0;
+    int32 PreviousSelection = 0, PreviousKnot=INDEX_NONE;
+    FVector2f StartPoint=FVector2f::ZeroVector;
+    bool bAdded=false;
     bool bLifted = false;
     FVector2f Anchor{}, StartCentre{};
     float StartScale = 1;

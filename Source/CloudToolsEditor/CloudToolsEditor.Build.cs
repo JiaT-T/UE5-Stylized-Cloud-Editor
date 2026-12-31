@@ -6,6 +6,7 @@ public class CloudToolsEditor : ModuleRules
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         PublicDependencyModuleNames.AddRange(new[] { "Core", "CoreUObject", "Engine" });
-        PrivateDependencyModuleNames.AddRange(new[] { "UnrealEd", "AssetRegistry", "MaterialEditor", "CloudTools", "StylizedCloudRuntime" });
+        PrivateDependencyModuleNames.AddRange(new[] { "UnrealEd", "AssetRegistry", "MaterialEditor", "CloudTools", "StylizedCloudRuntime",
+            "MeshDescription", "StaticMeshDescription" });
     }
 }

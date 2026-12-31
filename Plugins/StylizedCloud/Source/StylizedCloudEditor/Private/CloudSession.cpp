@@ -30,6 +30,7 @@ void FCloudSession::Detach()
     Layer.Reset();
     bDragging=false;
     bShow=true;
+    bParameter=false;
     Pending=0;
     Draft={};
 }
@@ -38,8 +39,34 @@ void FCloudSession::StartGroup()
 {
     Cancel();
     Selection=0;
+    Knot=INDEX_NONE;
     Tool=ECloudTool::Draw;
     Message=TEXT("在网格内按下左键，画出新云团");
+}
+
+const FCloudGroup* FCloudSession::Selected() const
+{
+    return Ready() ? Current().Groups.FindByPredicate([this](const auto& G){return G.Id==Selection;}) : nullptr;
+}
+
+void FCloudSession::Select(int32 Id)
+{
+    Selection=Id;
+    Knot=INDEX_NONE;
+    if (const auto* G=Selected())
+    {
+        if (G->IsRibbon()) { Tool=ECloudTool::Ribbon; Knot=0; bGrid=true; }
+        else if (Tool==ECloudTool::Ribbon) Tool=ECloudTool::Draw;
+    }
+}
+
+void FCloudSession::StartRibbon()
+{
+    Cancel();
+    Select(0);
+    Tool=ECloudTool::Ribbon;
+    bGrid=true;
+    Message=TEXT("左键依次放置控制点，拖动圆点调整曲线");
 }
 
 bool FCloudSession::Inside(FVector2f P) const
@@ -47,11 +74,13 @@ bool FCloudSession::Inside(FVector2f P) const
     return Ready() && !P.ContainsNaN() && P.GetAbsMax()<Layer->WidthM()*.5f;
 }
 
-bool FCloudSession::Begin(FVector2f Point)
+bool FCloudSession::Begin(FVector2f Point,int32 Handle,bool Insert)
 {
     const double Input=FPlatformTime::Seconds();
     if (!Inside(Point) || bDragging || GEditor->IsTransactionActive()) return false;
     PreviousSelection=Selection;
+    PreviousKnot=Knot;
+    bAdded=false;
     Draft=Layer->Drawing;
     Anchor=Point;
     bLifted=false;
@@ -61,11 +90,47 @@ bool FCloudSession::Begin(FVector2f Point)
         if (Hit) Selection=Hit;
         else if (Tool==ECloudTool::Move)
         {
-            Message=TEXT("请在云团的平面投影内按下左键");
+            Message=TEXT("请在元素的平面投影内按下左键");
             return false;
         }
     }
     FCloudGroup* Group=Draft.Find(Selection);
+    if (Tool==ECloudTool::Ribbon)
+    {
+        if (!Group || !Group->IsRibbon())
+        {
+            Group=&Draft.Add(FVector2f::ZeroVector);
+            Selection=Group->Id;
+            Group->Ribbon.Seed=Group->Id*17;
+        }
+        if (!Group->bEnabled) { Message=TEXT("请先启用云带"); return false; }
+        auto& Points=Group->Ribbon.Points;
+        if (Points.IsValidIndex(Handle)) Knot=Handle;
+        else
+        {
+            if (Group->Ribbon.bClosed && !Insert)
+            {
+                Message=TEXT("已闭合，拖动圆点或按 Shift 在所选点后插入");
+                return false;
+            }
+            const int32 Index=Insert && Points.IsValidIndex(Knot) ? Knot+1 : Points.Num();
+            FCloudKnot NewPoint;
+            NewPoint.Position=Group->Local(Point);
+            NewPoint.Radius/=Group->Scale;
+            Points.Insert(NewPoint,Index);
+            Knot=Index;
+            bAdded=true;
+        }
+        StartPoint=Points[Knot].Position;
+        bDragging=true;
+        if (bAdded) Request(Input);
+        return true;
+    }
+    if (Group && Group->IsRibbon() && (Tool==ECloudTool::Draw || Tool==ECloudTool::Erase))
+    {
+        Message=TEXT("画笔只作用于手绘云团，请选择或新建云团");
+        return false;
+    }
     if (Tool==ECloudTool::Draw && !Group)
     {
         Group=&Draft.Add(Point);
@@ -73,7 +138,7 @@ bool FCloudSession::Begin(FVector2f Point)
     }
     if (!Group || !Group->bEnabled)
     {
-        Message=TEXT("请先选择一个已启用的云团");
+        Message=TEXT("请先选择一个已启用的元素");
         return false;
     }
     StartCentre=Group->Centre;
@@ -100,7 +165,15 @@ void FCloudSession::Drag(FVector2f Point)
     if (!bDragging || !Inside(Point)) { Lift(); return; }
     auto* Group=Draft.Find(Selection);
     if (!Group) return;
-    if (Tool==ECloudTool::Move)
+    if (Tool==ECloudTool::Ribbon)
+    {
+        if (!Group->Ribbon.Points.IsValidIndex(Knot)) return;
+        auto& P=Group->Ribbon.Points[Knot].Position;
+        const auto Local=StartPoint+(Point-Anchor)/Group->Scale;
+        if (P.Equals(Local,.01f)) return;
+        P=Local;
+    }
+    else if (Tool==ECloudTool::Move)
     {
         const float Limit=Layer->WidthM()*.49f;
         const auto C=StartCentre+(Point-Anchor);
@@ -133,7 +206,9 @@ void FCloudSession::Tick()
 {
     if (!Ready()) return;
     if (bDragging && Pending && FPlatformTime::Seconds()-Last>=1./40.) Flush();
-    if (!bDragging && Selection && !Layer->Drawing.Find(Selection)) Selection=0;
+    if (!bDragging && Selection && !Layer->Drawing.Find(Selection)) Select(0);
+    if (const auto* G=Selected(); G && G->IsRibbon())
+        Knot=FMath::Clamp(Knot,0,G->Ribbon.Points.Num()-1);
 }
 
 void FCloudSession::Flush()
@@ -169,9 +244,11 @@ void FCloudSession::End()
     if (!bDragging) return;
     if (!Pending) Pending=FPlatformTime::Seconds();
     bDragging=false;
-    const TCHAR* Label=Tool==ECloudTool::Move ? TEXT("移动云团") :
-        Tool==ECloudTool::Scale ? TEXT("缩放云团") :
+    const TCHAR* Label=bParameter ? TEXT("调整云带参数") : Tool==ECloudTool::Ribbon ? (bAdded ? TEXT("放置控制点") : TEXT("移动控制点")) :
+        Tool==ECloudTool::Move ? TEXT("移动元素") :
+        Tool==ECloudTool::Scale ? TEXT("缩放元素") :
         Tool==ECloudTool::Erase ? TEXT("擦除笔划") : TEXT("绘制笔划");
+    bParameter=false;
     Save(MoveTemp(Draft),Label);
     Pending=0;
 }
@@ -180,7 +257,9 @@ void FCloudSession::Cancel()
 {
     if (!bDragging) return;
     bDragging=false;
+    bParameter=false;
     Selection=PreviousSelection;
+    Knot=PreviousKnot;
     Draft={};
     Pending=0;
     if (Ready()) Layer->Present(Layer->Drawing,bShow);
@@ -194,7 +273,7 @@ void FCloudSession::Toggle()
     if (auto* G=Next.Find(Selection))
     {
         G->bEnabled=!G->bEnabled;
-        Save(MoveTemp(Next),TEXT("切换云团可见性"));
+        Save(MoveTemp(Next),TEXT("切换元素可见性"));
     }
 }
 
@@ -206,8 +285,87 @@ void FCloudSession::Delete()
     {
         Selection=0;
         Tool=ECloudTool::Draw;
-        Save(MoveTemp(Next),TEXT("删除云团"));
+        Save(MoveTemp(Next),TEXT("删除元素"));
     }
+}
+
+
+void FCloudSession::CloseLoop()
+{
+    if (!Ready() || bDragging) return;
+    auto Next=Layer->Drawing;
+    auto* G=Next.Find(Selection);
+    if (!G || G->Ribbon.Points.Num()<3) return;
+    G->Ribbon.bClosed=!G->Ribbon.bClosed;
+    Tool=ECloudTool::Ribbon;
+    Save(MoveTemp(Next),TEXT("切换云带首尾连接"));
+}
+
+void FCloudSession::RemoveKnot()
+{
+    if (!Ready() || bDragging) return;
+    auto Next=Layer->Drawing;
+    auto* G=Next.Find(Selection);
+    if (!G || !G->Ribbon.Points.IsValidIndex(Knot)) return;
+    auto& Points=G->Ribbon.Points;
+    if (Points.Num()==1) { Delete(); return; }
+    Points.RemoveAt(Knot);
+    if (Points.Num()<3) G->Ribbon.bClosed=false;
+    Knot=FMath::Min(Knot,Points.Num()-1);
+    Save(MoveTemp(Next),TEXT("删除控制点"));
+}
+
+void FCloudSession::Reorder(int Step)
+{
+    if (!Ready() || bDragging) return;
+    auto Next=Layer->Drawing;
+    const int I=Next.Groups.IndexOfByPredicate([this](const auto& G){return G.Id==Selection;});
+    if (I==INDEX_NONE || !Next.Groups.IsValidIndex(I+Step)) return;
+    Next.Groups.Swap(I,I+Step);
+    Save(MoveTemp(Next),TEXT("调整元素顺序"));
+}
+
+float FCloudSession::BandValue(EBandField Field) const
+{
+    const auto* G=Selected();
+    if (!G || !G->Ribbon.Points.IsValidIndex(Knot)) return 0;
+    const FCloudKnot& P=G->Ribbon.Points[Knot];
+    switch (Field)
+    {
+        case EBandField::Width: return P.Radius*2*G->Scale;
+        case EBandField::Strength: return P.Strength;
+        case EBandField::Edge: return G->Ribbon.Hardness;
+        default: return float(G->Ribbon.Seed);
+    }
+}
+
+void FCloudSession::BeginParameter()
+{
+    if (!Ready() || bDragging || GEditor->IsTransactionActive()) return;
+    const auto* G=Selected();
+    if (!G || !G->Ribbon.Points.IsValidIndex(Knot)) return;
+    PreviousSelection=Selection;
+    PreviousKnot=Knot;
+    Draft=Layer->Drawing;
+    bParameter=true;
+    bDragging=true;
+}
+
+void FCloudSession::SetParameter(EBandField Field,float Value)
+{
+    if (!bParameter || !bDragging) return;
+    const double Input=FPlatformTime::Seconds();
+    auto* G=Draft.Find(Selection);
+    if (!G || !G->Ribbon.Points.IsValidIndex(Knot)) return;
+    auto& P=G->Ribbon.Points[Knot];
+    switch (Field)
+    {
+        case EBandField::Width: P.Radius=Value*.5f/G->Scale; break;
+        case EBandField::Strength: P.Strength=Value; break;
+        case EBandField::Edge: G->Ribbon.Hardness=Value; break;
+        case EBandField::Seed: G->Ribbon.Seed=FMath::RoundToInt(Value); break;
+    }
+    Request(Input);
 }
 
 void FCloudSession::ShowPreview()
@@ -228,11 +386,14 @@ bool FCloudSession::CanHistory(bool bRedo) const
 void FCloudSession::History(bool bRedo)
 {
     if (!CanHistory(bRedo)) return;
-    const int32 Before=Layer->Drawing.Groups.Num();
+    TSet<int32> Before;
+    for (const auto& Group:Layer->Drawing.Groups) Before.Add(Group.Id);
     if (bRedo) GEditor->RedoTransaction();
     else GEditor->UndoTransaction();
     if (!Ready()) return;
-    if (Layer->Drawing.Groups.Num()>Before && !Selection) Selection=Layer->Drawing.Groups.Last().Id;
+    // The restored item need not be last after reordering a mixed drawing.
+    for (const auto& Group:Layer->Drawing.Groups)
+        if (!Before.Contains(Group.Id)) { Select(Group.Id); break; }
     if (!bShow) Layer->Present(Layer->Drawing,false);
     Tick();
     Message=bRedo ? TEXT("已重做") : TEXT("已撤销");
